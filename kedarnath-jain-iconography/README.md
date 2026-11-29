@@ -45,6 +45,7 @@ At this quality, a śrīvatsa, a pedestal emblem, a club in the hand or an erect
 | **R3** | 04:28–04:31. Clearest **04:30.22** | Stepped lintel mouldings above a doorway. No figure |
 | **R4** | 04:31.9–04:33.1. Clearest **04:32.50** | **Small figure smeared with orange and yellow paste** on the block directly above the lintel mouldings |
 | **R5** | 04:34–04:41. Clearest **04:36.90, 04:37.73** | **Horizontal frieze of standing figures** in high relief, closely packed, silt-coated |
+| **R5-S** | 04:39.9–04:40.8. Clearest **04:40.00** | **Seated-looking figure inside the same frieze.** This is the figure circled in the X post the user sent (matched to 04:40.5) |
 | **R6** | 04:42–04:45 | Carved bands (scroll, lozenge pattern) and a door jamb with a recessed panel. Plastic flower garland and yellow string hanging |
 
 R1 at 04:08 and at 04:46 look like the **same block filmed twice** [INF].
@@ -80,6 +81,24 @@ R1 at 04:08 and at 04:46 look like the **same block filmed twice** [INF].
 | Above | A plain, roughly rectangular block above the frieze at 04:34.14. No umbrellas or tree visible |
 | Location | Same doorway, above or beside the lintel. Its exact relation to R3 and R4 is unclear |
 | Condition | Grey silt coat with white flecks (flood residue). Lit by one lamp. Some frames motion-blurred (04:39.50) |
+
+### R5-S: the seated-looking figure inside the frieze (04:39.9–04:40.8)
+
+**[SEEN]** (`frames/04m39_90s.jpg`, `04m40_00s.jpg`, `04m40_33s.jpg`, `04m40_50s.jpg`; `zoom/seq_0438-0442_3fps.jpg`, `zoom/post-vs-video_0440.jpg`)
+
+| Part | Observation |
+|---|---|
+| Outline | Among the standing figures, one has a **different, stacked outline**: a small rounded top with a bright speck (paste or an offering?), a **larger rounded mass** below it, then **two or three broad horizontal bands**, the lowest like a cushion or seat |
+| Posture | **Consistent with a figure seated cross-legged.** It is the clearest seated outline anywhere in the video. Legs, knees and feet cannot be separated |
+| Hands | Unclear. One band could be hands resting in the lap, arms, or a belly fold |
+| Head | Unclear which part is the head. Either the small top (with the rounded mass as torso or belly), or the rounded mass (with the small top as a cranial knot or crown) |
+| Chest / body | Silt-coated. No śrīvatsa, ornaments or genitals visible |
+| Pedestal | The lowest band may be a seat or cushion. No emblem visible |
+| Surround | Standing figures of R5 continue to its left. Above and around: no umbrella, halo or tree visible |
+| Location | Same frieze as R5, toward the right end of what the camera shows. The camera then drops to the carved band below (04:41.9) |
+| Condition | Grey silt coat with white flecks, motion blur, one lamp. **Enlarging beyond 1× shows only compression blocks**, so judge it from the whole frame |
+
+**The X post.** The screenshot the user sent (an X post by @truePolarBear reposting an Instagram clip, captioned "Kedarnath is also originally a Jain temple") circles this figure. Its copy is re-encoded, sped up to 1.25× and partly covered by the red circle. The 480p copy shows the same moment more clearly.
 
 ### R1: the pale weathered block (04:08–04:22, 04:46–04:54)
 
@@ -168,6 +187,8 @@ Scored as **Present / Absent / Unclear** at this resolution.
 | Snake hood | Absent | Absent | Absent | Absent | **Lobed canopy: possible** |
 | Jain inscription / Siddhacakra / aṣṭamaṅgala | Absent | Absent | Absent | Absent | Absent |
 
+**R5-S** (04:40) scores like R4: a seated outline is possible, posture beyond that is unclear, and every specific marker is not visible.
+
 **Net result:**
 - **No positive Tirthankara marker is visible anywhere in the video.**
 - **What looks Jain** is the overall silhouettes: a seated-looking figure in the lintel zone (R4), a row of frontal standing figures (R5), and a lobed canopy (red panel).
@@ -195,6 +216,8 @@ Scored as **Present / Absent / Unclear** at this resolution.
 
 2. **A row of frontal standing figures runs across the same doorway (R5, 04:34–04:41).** Upright, symmetrical, crownless-looking, arms apparently hanging. That is the Jain kayotsarga formula. Rows of Jinas on lintels and jambs are a standard Jain device. A. Ghosh (*Jaina Art and Architecture*, vol. 2) records exactly this in Uttarakhand: at the **Manya complex, Dwarahat (Kumaon)**, "some of the temple-lintels and base of the platform bear crude figures of the Jinas". He dates it around the 14th century under the later Katyuri rajas. He also notes a 10th-century Jain establishment there, with an inscription of 983 naming an *ārjikā* (Jain nun).
 
+2b. **Inside that row sits a seated figure (R5-S, 04:39.9–04:40.8, clearest 04:40.00).** Standing figures run up to a figure with a stacked, seated outline: a small top, a rounded head, then bands for the arms in the lap, the crossed legs and the cushion. A seated Jina among standing Jinas in kayotsarga is a classic Jain grouping, as in multi-Jina panels and Jina lintels. This is the clearest seated outline in the whole video, and the figure the X post circles.
+
 3. **The paste on R4 is yellow and orange, at the head and the chest/lap.** Shvetambara *navāṅga pūjā* applies saffron-sandal paste to nine points of a Jina's body, head and chest among them. The paste pattern is at least compatible with a Jina that was later absorbed into Hindu worship.
 
 4. **Ring-shaped forms at the sides of the R1 heads (04:47.14, 04:49.14)** could be **elongated, pierced, empty earlobes**. Jinas have them because they renounced ornaments.
@@ -217,6 +240,7 @@ Scored as **Present / Absent / Unclear** at this resolution.
 |---|---|---|---|---|
 | 1 | R4 is a Jina as lalāṭa-bimba | **Weak–Moderate.** Right location, form unreadable | **Ganesha is one of the commonest lintel figures on Hindu doorways across North India, the hills included**, and he is the deity routinely smeared with **sindoor (orange)**. A broad-based seated silhouette is exactly Ganesha's pot-bellied seated form. Other readings: **Lakulisha** (seated, a standard Shaiva lintel figure; look for club and ūrdhvaliṅga), seated Shiva, Gajalakshmi. No crown, trunk, club or extra arm can be *excluded* at this quality, and no Jain feature can be *seen*. Not shown to be at the lintel centre | 480p, single lamp, paste over head and chest. **Unreliable for identification** |
 | 2 | R5 is a row of kayotsarga Jinas | **Weak–Moderate** | **Navagraha friezes** (planetary deities, nine, or eight in earlier examples without Ketu) are a standard lintel frieze of North Indian Hindu doorways from the early-medieval period on. R5 shows **at least 8** figures, which fits that count. **Saptamātṛkā** and **Daśāvatāra** rows are also common. A Navagraha row ends with Rahu as a bust and Ketu with a serpent tail, and Surya holds two lotuses; none is readable here. The diagonal element on the 04:37.73 figure suggests a held attribute. Jinas hold nothing. **Counting the figures** (9 = grahas, 24 = Jinas) would settle it, and the pan never shows both ends | Silt-coated, motion-blurred |
+| 2b | R5-S is a seated Jina among standing Jinas | **Weak–Moderate.** The best single frame for the Jain reading | The same stacked outline fits a **pot-bellied seated figure**, Ganesha or Kubera, with the rounded mass as an elephant head or a belly. A Jina has a broad chest and a slim waist, not a round mass. Hindu rows of mother goddesses (Saptamātṛkā) are flanked by a **seated Ganesha and by Virabhadra**, and Virabhadra is among Kedarnath's known images. **Even a confirmed Jina in one frieze would not make the temple originally Jain:** carved blocks are reused, and Jain and Hindu images sometimes share a building | Silt, blur, one lamp. Readable only as an outline |
 | 3 | Yellow/orange paste = kesar pūjā | **Weak** | Turmeric, sandal and sindoor are applied in daily Hindu worship at Kedarnath. Paste reflects **current** worship, not origin. Sindoor (the orange) is not applied to Tirthankara images. *(Jain-side caveat: Jains do apply sindoor to guardian deities such as Kṣetrapāla or Bhairava. A sindoor-coated figure in a Jain shrine would be a guardian, not the Jina.)* | Colour visible; meaning inferential |
 | 4 | Ring forms = pierced Jina earlobes | **Weak** | Large ring **kuṇḍalas** are worn by nearly every Hindu deity, by the Pandavas and by goddesses. Ornaments would **exclude** a Jina (except a crowned Jīvantasvāmī). The rings look **attached and solid-rimmed**, which reads more like ornaments [INF] | Heavy erosion |
 | 5 | Red panel = Parshvanatha | **Weak** | The lobes could be serpent hoods of a **Nāga devatā** (Nāga worship is pervasive in Garhwal), Shesha or Balarama, or simply a cusped arch. The figures are **not** in dhyana or kayotsarga (left figure angled). There are **several** figures, not one Jina under one hood. Fresh sindoor = Hindu worship | Clearest at 05:18.80, still ambiguous |
@@ -241,7 +265,7 @@ Scored as **Present / Absent / Unclear** at this resolution.
 - **What the footage shows:** figures in exactly the positions where a Jain shrine would place Jinas, the lintel zone and the door jambs, with silhouettes that *resemble* Jina formulas.
 - **What it does not show:** a single diagnostic Jain feature.
 - **What the context points to:** every legible context marker (sindoor worship, the modern Shaiva fittings, the aniconic rock, the probable Ganesha lintel position) points to a Hindu reading.
-- **Rating:** on this video alone, the Jain case is **Weak, with two Weak–Moderate leads (R4, R5)**. These are worth checking in person, not asserting.
+- **Rating:** on this video alone, the Jain case is **Weak, with three Weak–Moderate leads (R4, R5, and the seated figure R5-S, the strongest of them)**. These are worth checking in person, not asserting.
 
 ---
 
@@ -249,7 +273,7 @@ Scored as **Present / Absent / Unclear** at this resolution.
 
 **On site** (raking light, scale bar, shoot each figure front-on)
 1. **R4 lintel figure:** after the paste is removed or photographed under raking light. Look for a **trunk**, **tusks**, **four arms** (Ganesha); **club + citron + ūrdhvaliṅga** (Lakulisha); **stacked hands + śrīvatsa + lion throne** (Jina).
-2. **R5 frieze:** **count the figures end to end** and photograph each one. Nine with a bust at one end = Navagraha. Twenty-four, or a repeating identical type with no attributes = Jinas.
+2. **R5 frieze:** **count the figures end to end** and photograph each one. Nine with a bust at one end = Navagraha. Twenty-four, or a repeating identical type with no attributes = Jinas. Photograph **R5-S** front-on: a trunk or a round belly means Ganesha; stacked hands, a slim waist and a chest mark mean a Jina. Also check whether the seated figure is the centre of the row or its end.
 3. **The garbhagriha door lintel** behind the signboard and box (00:13.84).
 4. Jamb-niche figures at 00:17 and 00:42, and the pilaster niches at 05:15. Check whether they are original or later insertions.
 5. The red panel (05:15–05:21): count the hoods and record the posture of the central figure.
@@ -278,7 +302,7 @@ Scored as **Present / Absent / Unclear** at this resolution.
 
 ## Files
 
-- `evidence/frames/`: 42 unaltered stills from the video, named by timestamp (`04m32_50s.jpg` = 04:32.50).
+- `evidence/frames/`: 46 unaltered stills from the video, named by timestamp (`04m32_50s.jpg` = 04:32.50).
 - `evidence/zoom/`: upscaled or contrast-enhanced crops. **Enhancement can create apparent shapes**, so check every claim against the matching file in `frames/`.
 - `evidence/contact-sheets/`:
   - `ref_0420-0445_every0.5s.jpg`: the 04:20–04:45 window.
