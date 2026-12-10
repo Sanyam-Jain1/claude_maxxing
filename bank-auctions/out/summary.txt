@@ -1,0 +1,151 @@
+## auction_records
+394537
+## cancelled
+16665
+## held_rounds
+370040
+## listing_ids
+121456
+## properties
+108994
+## reserve_value_cr_upcoming
+10101
+## first_date
+2024-07-09
+## last_date
+2029-10-27
+## fail_rate_min
+0.757
+## fail_rate_rounds
+318709
+## relists
+268878
+## relist_same_price
+0.574
+## relist_cut
+0.369
+## relist_raised
+0.057
+## median_cut_when_cut
+0.099
+## rounds_dist
+{1: 42335, 2: 18994, 3: 12265, 4: 8726, 5: 6065, 6: 4502, 7: 3462, 8: 2668, 9: 2255, 10: 7722}
+## props_5plus
+26674
+## props_10plus
+7722
+## median_total_cut_10plus
+0.194
+## share_10plus_cut_lt10pct
+0.269
+## bank_table
+                                      properties  held_rounds  fail_rate_min  relists  same_price  raised  median_cut_when_cut  avg_rounds  props_10plus
+bank                                                                                                                                                    
+Canara Bank                                21838     110448.0          0.843  91110.0       0.541   0.044                0.055       5.172        3830.0
+Punjab National Bank                       15363      62172.0          0.816  47930.0       0.615   0.110                0.100       4.120        1319.0
+Union Bank of India                        12309      52841.0          0.810  41430.0       0.641   0.032                0.100       4.366        1321.0
+Bank of India                               7669      25506.0          0.741  18125.0       0.770   0.037                0.100       3.363         422.0
+Bank of Baroda                             11206      24798.0          0.602  14265.0       0.459   0.042                0.100       2.273         158.0
+State Bank of India                        11876      23858.0          0.553  12628.0       0.554   0.029                0.100       2.063         114.0
+Bank of Maharashtra                         5713      17615.0          0.744  12549.0       0.495   0.107                0.098       3.197         221.0
+Indian Bank                                 8602      16807.0          0.538   8684.0       0.484   0.050                0.100       2.010          40.0
+Central Bank of India                       4126      11303.0          0.691   7332.0       0.619   0.034                0.105       2.777         152.0
+Indian Overseas Bank                        3361       9654.0          0.690   6429.0       0.259   0.070                0.105       2.913          85.0
+UCO Bank                                    3684       7855.0          0.596   4286.0       0.545   0.084                0.100       2.163          24.0
+Punjab & Sind Bank                          1884       4710.0          0.669   2894.0       0.782   0.073                0.099       2.536          35.0
+Industrial Development Bank of India         696       1561.0          0.633    919.0       0.235   0.005                0.084       2.320           1.0
+## state_table
+                  properties  fail_rate_min  same_price  avg_rounds
+Kerala                  8285          0.812       0.535       4.181
+Punjab                  4724          0.794       0.666       4.085
+Maharashtra            15793          0.800       0.618       4.016
+Karnataka               6951          0.784       0.560       3.976
+Madhya Pradesh          4252          0.778       0.594       3.736
+Uttarakhand             1337          0.770       0.521       3.694
+Delhi                   1161          0.772       0.584       3.680
+Himachal Pradesh         649          0.778       0.535       3.650
+Gujarat                10306          0.766       0.550       3.491
+Uttar Pradesh          12664          0.742       0.601       3.295
+Tamil Nadu              9706          0.730       0.519       3.275
+Haryana                 1940          0.722       0.586       3.242
+West Bengal             9069          0.745       0.623       3.195
+Assam                   1097          0.721       0.545       3.064
+Chhattisgarh            1694          0.723       0.635       2.983
+Telangana               2462          0.698       0.532       2.910
+Jharkhand               1528          0.684       0.552       2.787
+Andhra Pradesh          7096          0.682       0.466       2.744
+Rajasthan               2062          0.665       0.537       2.624
+Odisha                  2602          0.634       0.518       2.551
+Bihar                   1959          0.595       0.522       2.185
+## type_table
+                                       properties  fail_rate_min  avg_rounds  median_cut
+Individual House                            41888          0.758       3.484       0.000
+Flat                                        23429          0.790       3.798       0.000
+Plot                                        15687          0.739       3.258       0.000
+Others                                      11570          0.656       2.701       0.000
+Shops                                        5693          0.784       3.813       0.000
+Industrial Plot with Factory Building        2239          0.771       3.556       0.000
+Godowns                                      1709          0.766       3.573       0.000
+Office                                       1705          0.793       3.942       0.000
+Industrial Shed                              1269          0.812       4.293       0.002
+Industrial Plot                              1161          0.773       3.591       0.000
+Shed with Plant and Machinery                 773          0.754       3.463       0.000
+Bungalow                                      672          0.741       3.289       0.000
+Villa                                         378          0.752       3.272       0.000
+Agriculture Land                              358          0.638       2.246       0.000
+## possession_table
+                         mean    size
+propertyPossessionType               
+Other                   0.515     964
+Physical                0.757  102387
+Symbolic                0.759  215358
+## price_band_table
+               mean    size
+reservePrice               
+<10L          0.708   46736
+10-25L        0.774  106495
+25-50L        0.762   77802
+50L-1Cr       0.754   43848
+1-5Cr         0.764   36750
+>5Cr          0.767    7078
+## sell_vs_move
+              mean    size
+move                      
+cut>15%      0.682    6544
+cut 0.5-15%  0.794   74592
+same         0.822  127208
+raised       0.827   12109
+## zombies
+2078
+## zombie_value_cr
+1322
+## deals
+245
+## deals_by_type
+{'Residential': 182, 'Commercial': 43, 'Industrial': 13, 'Other': 7}
+## deals_value_cr
+115
+## decimal_slips
+148
+## decimal_slips_low
+118
+## live_listings
+72745
+## stale_props
+77345
+## stale_still_listed
+0.427
+## gone_by_rounds
+{1: 0.448, 2: 0.187, 3: 0.116, 4: 0.082, 5: 0.051, 6: 0.036, 7: 0.024, 8: 0.016, 9: 0.011, 10: 0.029}
+## gone_median_cut
+0.0
+## parked_no_auction
+17714
+## parked_value_cr
+16349
+## upcoming_props
+7832
+## upcoming_already_failed
+0.8
+## upcoming_failed_5plus
+0.442
