@@ -41,7 +41,7 @@ Companion to `README.md` (the footage) and `history-and-sources.md` (the Jain-or
 | Mar 2015 | **IIT Madras interim report**: the foundation is not damaged and the temple is stable. Non-destructive testing was used. An ASI official said the settlements seen "were not due to the flash floods, but were formed when the temple structure was raised". The final report was "expected shortly", and I found no trace of it | [Tribune](https://www.tribuneindia.com/news/archive/features/kedarnath-shrine-s-foundation-is-not-damaged-say-iit-experts-60213); [Business Standard](https://www.business-standard.com/article/pti-stories/no-major-danger-to-kedarnath-shrine-iit-experts-115032900143_1.html) |
 | 2022 | Sanctum walls clad with 550 gold layers, using drilling. The BKTC says the ASI supervised; ASI officials say they were not in the loop | [ThePrint](https://theprint.in/india/kedarnath-dhams-sanctum-sanctorum-decorated-with-550-gold-layers/1182878); [Tribune](https://www.tribuneindia.com/news/nation/kedarnath-priests-oppose-gold-plating-of-temple-walls-said-it-amounted-to-tampering-with-centuries-old-traditions-432679); [NewsClick](https://www.newsclick.in/node/54754) |
 | 2023 | A senior priest alleges the "gold" is brass. The BKTC calls it a conspiracy | [Tribune](https://www.tribuneindia.com/news/nation/kedarnath-senior-priest-alleges-scam-in-gold-plating-of-temples-walls-bktc-dismisses-claims-518233/amp); [Outlook](https://www.outlookindia.com/amp/story/national/kedarnath-gold-scam-video-shows-gold-bricks-on-temple-wall-turning-into-brass-officials-cry-conspiracy--news-296187) |
-| Dec 2024 | A Lok Sabha question asks whether the ASI restored the temple after 2013. I could not retrieve the answer | [Lok Sabha AU1011](https://eparlib.sansad.in/bitstream/123456789/2983800/1/AU1011_zCv95J.pdf) (server returned 503) |
+| Dec 2024 | A Lok Sabha question asks whether the ASI restored the temple after 2013. The answer, per search-indexed text, says the temple "was restored by ASI". I could not open the full PDF | [Lok Sabha AU1011](https://eparlib.sansad.in/bitstream/123456789/2983800/1/AU1011_zCv95J.pdf) (server returned 503) |
 
 ---
 
@@ -108,7 +108,7 @@ If any of the 16 inscriptions, or any carving, is on the sanctum walls now under
 
 | Record | Held by | How to get it |
 |---|---|---|
-| Estampages and readings of the inscriptions (16 donatory, 2013–14) | ASI Epigraphy Branch, Mysuru | RTI to the Director (Epigraphy). Also check the *Annual Report on Indian Epigraphy* volumes for 2013–14 onward (not online in full text; scanned volumes are on the Internet Archive up to about 2018–19) |
+| Estampages and readings of the inscriptions (16 donatory, 2013–14) | ASI Epigraphy Branch, Mysuru | RTI to the Director (Epigraphy). **Checked (Dec 2026):** the full text of the *Annual Report on Indian Epigraphy* for 2013–14 through 2018–19 (Internet Archive scans) has **no Kedarnath or Rudraprayag entry**. The "Kedara" hits are Karnataka and Tamil Nadu temples. Volumes from 2019–20 on are not online. OCR can miss entries, so check the printed index if possible |
 | ASI "detailed report and estimate" (2013), Phase I/II completion reports, photo documentation, total-station survey | ASI Dehradun Circle | RTI to the Superintending Archaeologist, Dehradun Circle |
 | List and photos of the 40+ recovered original members | ASI Dehradun Circle | Same RTI |
 | GSI ground-penetrating radar results (2013) | Geological Survey of India; copy forwarded to the Uttarakhand govt | RTI to GSI Northern Region, Lucknow, or to the state |
