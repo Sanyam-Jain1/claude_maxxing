@@ -10,7 +10,7 @@ From the PDF I picked **#1, the bank-auction property finder**. Of the shortlist
 - **Insurance ombudsman** awards are no longer published.
 - **BAANKNET** has an open listing API (robots.txt allows everything) that returns **every auction round since July 2024**, with reserve price, bank, location and the scanned sale notice.
 
-The portal itself only shows the *current* auction. Stitching the rounds together per property gives a history that nobody publishes.
+The portal itself only shows the *current* auction. Stitching the rounds together per property gives a history the portal doesn't show. A couple of listing sites now show the previous round for each listing (BankAuctionDeals, eAuctionsNews), but none publishes failure rates, same-price relists or bank-by-bank behaviour. See the [landscape report](../reports/Indian%20bank%20auction%20tools%20landscape.md).
 
 ## Headline discovery
 
@@ -18,7 +18,8 @@ The portal itself only shows the *current* auction. Stitching the rounds togethe
 
 - **7,722 properties have gone under the hammer 10 or more times.** One 208 sq ft flat in Virar has been auctioned **28 times in 28 months**, 25 of them at an unchanged price.
 - **₹10,101 crore** of property is scheduled for auction right now. **80% of it has already failed at least once, and 44% has failed five or more times.**
-- None of this appears in official figures. The last published numbers (Sept 2026) say "more than 87,000 property auctions" and "₹72,000 crore auctioned" since July 2024, with no failure rate ([Angel One, citing ET, 9 Sep 2026](https://www.angelone.in/news/economy/banks-eyes-to-e-auction-vehicles-on-baanknet-to-accelerate-recoveries)). By that date the portal had actually held **331,112 rounds for 100,789 distinct properties**.
+- Official figures give no failure rate. The Sept 2026 numbers say "more than 87,000 property auctions" and "₹72,000 crore auctioned" since July 2024 ([Angel One, citing ET, 9 Sep 2026](https://www.angelone.in/news/economy/banks-eyes-to-e-auction-vehicles-on-baanknet-to-accelerate-recoveries)). By that date the portal had actually held **331,112 rounds for 100,789 distinct properties**.
+- The scale of failure has been reported once before. A June 2026 Mint report (syndicated by Hindustan Times) said only 26,493 of 272,208 BAANKNET auctions between Jul 2024 and Apr 2026 drew any bid, so over 90% got none ([HT via PressReader](https://www.pressreader.com/india/hindustan-times-ranchi/20260625/281758456006911)). That fits our ≥75.7%, which is a floor. The official "14.74% success rate" counts out-of-auction settlements as successes. What is new here is the property-level loop: same-price relists, what happens after each pricing decision, the bank table and the parked stock.
 
 ## Best findings
 
@@ -113,6 +114,7 @@ Filter: an auction scheduled now, 5+ rounds, physical possession, reserve down 3
    - Re-auction prices are predictable: after a failed round the price either stays put (57%) or drops 10% (most cuts). Rounds come every ~39 days (median) and three in four fail, so a patient bidder can usually wait a round at no risk.
    - A simple product would show what BAANKNET hides: each property's full auction history, the expected next reserve, and the chance this round fails, plus notice-extracted dues and litigation status.
    - The obvious first customers are investors and brokers who already use bank auctions.
+   - Competition: BankAuctionDeals already sells previous-round comparison, relist alerts and tribunal (DRT) checks for ₹2,500 a quarter. Its public index shows a 10.0% median cut, matching our 9.9%. Retail listings alone are a crowded, cheap market.
 2. **A story worth publishing.**
    - The angle is the "auction loop": 57% repeat-price relists, the 28-round Virar flat, ₹109 crore reserve for a ₹1.44 crore debt, 10× typos, and the bank league table.
    - None of this contradicts the official numbers. It is what they leave out.
@@ -120,7 +122,7 @@ Filter: an auction scheduled now, 5+ rounds, physical possession, reserve down 3
 3. **Sell it to the banks.**
    - Canara, PNB and Union Bank burn most rounds. A pricing tool ("this lot needs a >15% cut, or a fresh valuation, to have a real chance") and an alert for 10× typos would save each bank thousands of wasted auctions, newspaper notices and inspection days a year.
    - Buyers here: PSB Alliance (which runs BAANKNET), bank recovery heads, and the Department of Financial Services.
-4. **Distressed-asset funds and ARCs.** The zombie list (₹1,322 crore) and the parked list (₹16,349 crore) are ready-made portfolios for bulk-purchase offers.
+4. **Distressed-asset funds and ARCs.** The zombie list (₹1,322 crore) and the parked list (₹16,349 crore) are ready-made portfolios for bulk-purchase offers. This is the weakest route: the landscape research found no fund that buys bank-auction properties in bulk. Funds and ARCs buy loan books instead.
 
 ## What I'd do next
 
