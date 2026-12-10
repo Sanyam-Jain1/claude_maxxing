@@ -86,22 +86,22 @@ Check the current PIO address on https://badrinath-kedarnath.gov.in before posti
 
 ## RTI 1, portal-safe version (paste this into rtionline.gov.in)
 
-1,737 characters. Uses only the characters the portal allows. Name and address go in the form fields, not in this text.
+1,894 characters. Uses only the characters the portal allows. Every fact is anchored to an official PIB release (19 Nov 2013 and 4 Jul 2014). Name and address go in the form fields, not in this text.
 
 ```
 Subject: Records of ASI work at Shri Kedarnath Temple, Rudraprayag, Uttarakhand, from 2013
 
 Under Section 6(1) of the RTI Act 2005, please provide copies of the following records. Electronic copies by email or CD are preferred under Section 7(9).
 
-1. The detailed report and estimate for conservation of Kedarnath Temple prepared by ASI in 2013, referred to in the Lok Sabha reply of 10 December 2013.
+1. The detailed report and the detailed estimates for conservation of Kedarnath Temple prepared by ASI in 2013, finalised before conservation work began in October 2013 (PIB release of 19 November 2013).
 
 2. The report of the ASI, GSI and EPIL team that inspected the temple on 2 and 3 August 2013.
 
 3. Progress or completion reports of Phase I (2013) and Phase II (2014 onwards) conservation work, with photographs of the mandapa, antarala and garbhagriha before and after chemical cleaning.
 
-4. The list with photographs of the original architectural members (reported as more than 40) recovered from the Kedarnath area after June 2013, and where each was reused.
+4. The list with photographs of the more than 40 original architectural members, some carved, retrieved from different parts of the Kedarnath settlement (PIB release of 4 July 2014), and where each was reused.
 
-5. For the 16 donatory inscriptions reported as revealed on the walls and columns inside the temple:
+5. For the 16 donatory inscriptions revealed by scientific cleaning on walls and columns inside the temple (PIB release of 4 July 2014):
 (a) location of each inscription
 (b) copies or photographs of the estampages taken by the Epigraphy Branch, Mysuru
 (c) any transcription, reading, summary or dating prepared
@@ -109,7 +109,7 @@ Under Section 6(1) of the RTI Act 2005, please provide copies of the following r
 
 6. Total station survey drawings of the temple site prepared by ASI in 2013.
 
-7. Interim and final structural assessment reports on the temple received by ASI from IIT Madras.
+7. Interim and final structural assessment reports on the temple and its foundation received by ASI from IIT Chennai (IIT Madras).
 
 8. Any correspondence, approval or supervision record of ASI about the gold cladding of the garbhagriha walls in 2022. If ASI holds no such record, please say so.
 
