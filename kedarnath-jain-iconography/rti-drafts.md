@@ -115,3 +115,12 @@ Under Section 6(1) of the RTI Act 2005, please provide copies of the following r
 
 If any record is held by another public authority or another office of ASI (such as the Dehradun Circle or the Epigraphy Branch), please transfer that part under Section 6(3) and inform me.
 ```
+
+---
+
+## Filing log
+
+| Date | Body | Route | Status |
+|---|---|---|---|
+| 11 Dec 2026 | Archaeological Survey of India (Ministry of Culture) | rtionline.gov.in, fee paid | Filed. Registration number held by the applicant. Reply due by about 10 Jan 2027 (plus 5 days for any part transferred under Section 6(3)) |
+| — | Shri Badarinath–Kedarnath Temple Committee | Speed post, Rs 10 IPO | Not yet sent |
