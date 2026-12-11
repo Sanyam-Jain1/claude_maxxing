@@ -1,0 +1,54 @@
+{
+  "levels_ft": {
+    "basin floor (original, first offset in W wall)": 28.35,
+    "basin floor where anchor stone lay": 28.93,
+    "spill-way working level (sill)": 30.97,
+    "sill of 2nd-stage inlet (E wall)": 30.43,
+    "sill of 1st-stage inlet (N wall)": 31.5,
+    "top of existing wall, SW corner": 37.37,
+    "ground level at SRG 3": 40.97,
+    "base of mound": 37.2,
+    "GTS bench mark on mound": 53.0,
+    "summit of mound": 55.52
+  },
+  "basin": {
+    "area_m2": 7993,
+    "volume_to_spillway_sill_m3": 6383,
+    "volume_to_inlet1_sill_m3": 7674,
+    "volume_to_max_water_m3": 26797,
+    "retained_depth_at_inlet1_sill_m": 0.96,
+    "retained_depth_at_inlet1_sill_ft": 3.15,
+    "rao_claimed_min_column_ft": 8.0
+  },
+  "tide_mc": {
+    "N": 200000,
+    "P_spring_HW_reaches_inlet1_sill": 0.162,
+    "P_spring_HW_gives_7ft_over_sill": 0.014,
+    "median_local_spring_HW_m": 4.23,
+    "median_sill_modern_m": 6.1,
+    "sensitivity_corr": {
+      "datum offset": 0.52,
+      "Gulf-head spring HW": 0.18,
+      "attenuation to Lothal": 0.59,
+      "sea level then": 0.23,
+      "land uplift since": 0.54
+    }
+  },
+  "inundation": {
+    "4 m": false,
+    "6 m": false,
+    "8 m": false,
+    "10 m": true,
+    "lothal_cell_elev_m": 9.0
+  },
+  "siltation_m_per_yr": {
+    "0.3": 0.057,
+    "0.5": 0.095,
+    "1.0": 0.19
+  },
+  "reservoir_days_full_fill": {
+    "1000": 365,
+    "2500": 279
+  },
+  "irrigation_ha_at_450mm": 6.0
+}

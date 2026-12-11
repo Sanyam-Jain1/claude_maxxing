@@ -1,0 +1,118 @@
+[
+  {
+    "lab": "TF-136",
+    "phase": "I",
+    "rao_date_BC_5730": "2080±135",
+    "CRA_BP": "3913±131",
+    "cal_BC_95": [
+      "2704–2029",
+      "2760–2717",
+      "2863–2803"
+    ],
+    "rao_accepted": false,
+    "context": "phase I"
+  },
+  {
+    "lab": "TF-135",
+    "phase": "IIA",
+    "rao_date_BC_5730": "1555±135",
+    "CRA_BP": "3403±131",
+    "cal_BC_95": [
+      "2033–1416",
+      "2108–2105"
+    ],
+    "rao_accepted": false,
+    "context": "phase IIA (dock built in IIA per Rao)"
+  },
+  {
+    "lab": "TF-133",
+    "phase": "IIB",
+    "rao_date_BC_5730": "1895±115",
+    "CRA_BP": "3733±112",
+    "cal_BC_95": [
+      "1787–1783",
+      "1839–1825",
+      "2466–1878"
+    ],
+    "rao_accepted": false,
+    "context": "phase IIB"
+  },
+  {
+    "lab": "TF-22",
+    "phase": "IIIB",
+    "rao_date_BC_5730": "2010±115",
+    "CRA_BP": "3845±112",
+    "cal_BC_95": [
+      "2578–1957",
+      "2615–2615"
+    ],
+    "rao_accepted": true,
+    "context": "flood layer sealing IIIB wall, SRG 2"
+  },
+  {
+    "lab": "TF-27",
+    "phase": "IIIB",
+    "rao_date_BC_5730": "2005±115",
+    "CRA_BP": "3840±112",
+    "cal_BC_95": [
+      "2002–1958",
+      "2576–2004"
+    ],
+    "rao_accepted": true,
+    "context": "flood deposit over IIIB house"
+  },
+  {
+    "lab": "TF-26",
+    "phase": "IIIB",
+    "rao_date_BC_5730": "1995±115",
+    "CRA_BP": "3830±112",
+    "cal_BC_95": [
+      "2504–1957",
+      "2508–2508",
+      "2572–2510"
+    ],
+    "rao_accepted": true,
+    "context": "same layer as TF-27"
+  },
+  {
+    "lab": "TF-29",
+    "phase": "IVA",
+    "rao_date_BC_5730": "1895±115",
+    "CRA_BP": "3733±112",
+    "cal_BC_95": [
+      "1787–1783",
+      "1839–1825",
+      "2466–1878"
+    ],
+    "rao_accepted": true,
+    "context": "cess pool, SRG 55"
+  },
+  {
+    "lab": "TF-23",
+    "phase": "VA",
+    "rao_date_BC_5730": "1865±110",
+    "CRA_BP": "3704±107",
+    "cal_BC_95": [
+      "1794–1778",
+      "1841–1821",
+      "2411–1876",
+      "2455–2414"
+    ],
+    "rao_accepted": true,
+    "context": "posthole, phase VA"
+  },
+  {
+    "lab": "TF-19",
+    "phase": "VA",
+    "rao_date_BC_5730": "1800±140",
+    "CRA_BP": "3641±136",
+    "cal_BC_95": [
+      "1651–1642",
+      "2364–1679",
+      "2407–2372",
+      "2453–2417"
+    ],
+    "rao_accepted": true,
+    "context": "layer sealing the dock's damaged W wall"
+  }
+]
