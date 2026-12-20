@@ -7,6 +7,11 @@ Status (2026-12-20):
   his 1980/1982 Rajghat notes and 1983 Muṇḍeśvarī paper, and Mukherjee's own 1985 statement
   of his method are openly available. Salomon 1982a/1986, Mukherjee 1983 and Sharma 1990 still
   need a library.
+- **Phase 1 (audit) done, with a decoding assessment**: see
+  [STEP2_AUDIT_AND_DECODING.md](STEP2_AUDIT_AND_DECODING.md). No published reading survives as
+  independent evidence; the Mukherjee method's rules let attested names fit most inscriptions
+  by chance; two Mukherjee readings fail an independent sign count. The best bilingual lead is
+  the Deogarh pillar (Vats 1952 pl. XIII c), which needs new photography.
 
 (The plan below was written before Phase 0; it is kept as written.)
 

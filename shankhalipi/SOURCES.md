@@ -17,7 +17,7 @@ source; **NOT FOUND** = no open copy located.
 | Salomon 1977–78, "Preliminary Report on the Shell Inscriptions (Part I)", *JAIH* 11 Suppl.: 1–32 | **FOUND** | [archive.org/details/dli.calcutta.11689](https://archive.org/details/dli.calcutta.11689) (PDF `H00290.pdf`, OCR text) | Text of the 1980 book, Part I. Survey of 310 inscriptions from 37 sites, with the history of research. Mukherjee was the project's academic guide |
 | Salomon 1978–79, "Preliminary Report … (Part II)", *JAIH* 12 Suppl.: 33–65 | **FOUND** | [archive.org/details/dli.calcutta.11690](https://archive.org/details/dli.calcutta.11690) (PDF `H00291.pdf`, 300 dpi) | Part II: site-by-site catalogue and analysis of features. **Photo plates, figs. 1–20, are on PDF pp. 231–240** (Junagadh, Rajgir, Kheri, Udayagiri, Eran 1/5/6/9, Salihundam, Kausambi, Susuniya, Rajaona, Rajim, Prahladpur, Mathura). The scan duplicates the page with figs. 5–6, and **figs. 7–8 are missing** from this copy. Halftone photos: enough to identify signs, too coarse for fine detail |
 | Salomon 1980, "A Shell Character Inscription on a Seal from Rajghat (Varanasi)", *JESI* 7 | **FOUND** | [archive.org/details/jesi-vol-7](https://archive.org/details/jesi-vol-7) | 7-character seal inscription. Salomon reports >400 specimens from >60 sites by then |
-| Salomon 1982b, "More on the Rajghat Shell Character Seal", *JESI* 9: 26–28 | **FOUND** | [archive.org/details/jesi-vol-9](https://archive.org/details/jesi-vol-9) | One of the Brāhmī–shell pairs that failed to match |
+| Salomon 1982b, "More on the Rajghat Shell Character Seal", *JESI* 9: 26–28 | **FOUND** | [archive.org/details/jesi-vol-9](https://archive.org/details/jesi-vol-9) | One of the Brāhmī–shell pairs that failed to match. Gives per-sign structure (subscripts, superscripts) from direct examination, used in step 2 §4 |
 | Salomon 1983, "More New Inscriptions from Mundesvari", *Sri Dinesacandrika* (Sircar Festschrift): 73–78, pl. 1–7 | **FOUND** | [archive.org/details/sri-dinesacandrika-studies-in-indology-shri-d-c-si](https://archive.org/details/sri-dinesacandrika-studies-in-indology-shri-d-c-si) (2 copies; also `bkal_sri-dinesacandrika-…`) | 31 more Muṇḍeśvarī shell inscriptions. Gives a **tentative reading** (*mahā-* as a recurring initial; "Mahāgṛhyaśruti"). **Reports the same name written at two sites** (Kheri 23 ≈ Muṇḍeśvarī site C; also the "Ślokacaukṣa" inscriptions): duplicates are key constraints |
 | Salomon 1980, *Shell Inscriptions* (Calcutta) | = the two JAIH supplements above | — | |
 | Salomon 1982a, "Progress toward Decipherment of the Shell Inscriptions", *Adyar Library Bulletin* 46: 93–172 | **NOT FOUND** | archive.org has ALB vol. 45 (1981) but not 46 | **The key analytical paper**: sign statistics (47-graph estimate), Brāhmī comparisons, failed Brāhmī–shell pairs, critique of Mukherjee. Needs a library copy or ILL |
@@ -43,6 +43,21 @@ source; **NOT FOUND** = no open copy located.
 | Mukherjee 1990, in Sharma (ed.) 1990: 45–71 | **NOT FOUND** | — | |
 | Sharma, R.K. (ed.) 1990, *Studies in the Shell Script* | **NOT FOUND** | Sold second-hand (Exotic India item UAQ065). No digital copy | Holds >100 additional MP inscriptions and many Mukherjee-method readings. Buy, or ILL |
 | Mukherjee 2005, "A Shell Inscription in a Garhwal Temple", *SIE* 31: 7–8 | **NOT FOUND** | | |
+
+## Found in the step-2 sweep (archive.org full text, 2026-12-20)
+
+The sweep ran 31 full-text queries ("shell inscription(s)", "shell character(s)", "śaṅkhalipi" and spellings,
+"conch script", etc.), filtered out the computing sense of "shell script", and read the matching passages of
+401 items. Most hits were bibliographies or passing mentions. The useful new items:
+
+| Item | Status | Where | Notes |
+|---|---|---|---|
+| Vats, M.S. 1952, *The Gupta Temple at Deogarh* (MASI 70) | **FOUND** | [archive.org/details/masi70guptatempleatdeogarhmadhosarupvats_754_x](https://archive.org/details/masi70guptatempleatdeogarhmadhosarupvats_754_x) | p. 28 and n.: the shell line on the left porch pillar, "Sri Govinda", beside the Brāhmī *…bhāgavata-Govindasyedaṃ nāma* (Chhabra's reading); Chhabra takes *idaṃ nāma* to refer to the shell line. **Plate XIII c is PDF page 80.** The archive OCR is unusable; we re-OCR'd pp. 20–60 with tesseract |
+| Padigar, S.V. 2010, "Śaṅkha lipi śāsanagaḷa avalōkana", in *Gunamadhura* (Kannada): ~206–210 | **FOUND** | [archive.org/details/bmshri.gunamadhura0000drpv](https://archive.org/details/bmshri.gunamadhura0000drpv) | Quotes further Mukherjee readings (Mathura, Rajaona, Susunia, Deogarh "Śrī Govinna", Bharhut 1990 form); proposes *Avimukteśvaraḥ* for the Rajghat seal; notes two unread shell inscriptions at Badami cave 3 (c. 578) and one at Sandur |
+| Subrahmanyam, R., article in *ITIHAS* (J. Andhra Pradesh State Archives), c. 1980 | **FOUND** | archive.org `aclarch00005a5`, p. 22 | Shell inscriptions in a pillared hall S of a Kārttikeya temple (Nagarjunakonda area); partial reading "gagagoraga" |
+| *Annual Report on Indian Epigraphy* volumes | **PARTIAL** | several ARIE volumes on archive.org | Entries "In shell characters" give find-spots of inscriptions not in Salomon 1978; a catalogue resource for step 3 |
+| *Epigraphia Indica* 22 (Jayaswal on Ci-Aruteun) | **FOUND** | archive.org `in.ernet.dli.2015.69621`, `in.gov.ignca.13301` | Jayaswal's reading is also quoted by Salomon, JAIH 12: 59–60 |
+| Salomon 1982a (Adyar Library Bulletin 46) | **NOT FOUND, rechecked** | archive.org holds only ALB vols 1–4, 6, 7, 9, 10, 45, 63, 80 and 83 | Still the main missing item |
 
 ## Other open items
 

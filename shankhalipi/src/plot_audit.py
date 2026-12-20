@@ -14,6 +14,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
+from audit_readings import pct  # noqa: E402  (same percentile rule as the printed tables)
+
 # Default validated categorical slots, in fixed order.
 C1, C2, C3, C4 = "#257de0", "#f47230", "#00b894", "#f2a600"
 INK, MUTED, GRID = "#1f2328", "#59636e", "#e6e8eb"
@@ -44,7 +46,7 @@ def fig_xent(a, out):
             v = rng.choice(v, 400, replace=False)
         y = i + rng.uniform(-0.22, 0.22, len(v))
         ax.scatter(v, y, s=10, color=c, alpha=0.45 if len(v) > 100 else 0.85, lw=0)
-        m = float(np.median(rows[::-1][i][1]))
+        m = float(pct(rows[::-1][i][1], .5))
         ax.plot([m, m], [i - 0.34, i + 0.34], color=INK, lw=2, solid_capstyle="round")
         ax.text(9.15, i, f"median {m:.2f}   n={len(rows[::-1][i][1])}", va="center", ha="left", color=MUTED, fontsize=8)
     ax.set_yticks(range(len(rows)))

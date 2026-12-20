@@ -1,0 +1,102 @@
+[
+ {
+  "inscription": "Barahat trident",
+  "signs": "6",
+  "confidence": "high",
+  "id": "M07",
+  "reader": "B.N. Mukherjee",
+  "reading": "anila-chamchala-sahaya-Mrig(anka)-Lalatat",
+  "aksharas": 16,
+  "verdict": "fail"
+ },
+ {
+  "inscription": "Bharhut 3",
+  "signs": "8-9",
+  "confidence": "moderate",
+  "id": "M06a",
+  "reader": "B.N. Mukherjee",
+  "reading": "Savacare 20 (or 80) phuva vucavo",
+  "aksharas": 10,
+  "verdict": "fail"
+ },
+ {
+  "inscription": "Khairigarh horse",
+  "signs": "6",
+  "confidence": "high",
+  "id": "M01",
+  "reader": "B.N. Mukherjee",
+  "reading": "Śrī Mahendrāditya",
+  "aksharas": 6,
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Ci-Aruteun",
+  "signs": "7-8",
+  "confidence": "high",
+  "id": "J01",
+  "reader": "H. Kern",
+  "reading": "Pūrṇṇawarmma padam",
+  "aksharas": "6-7",
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Ci-Aruteun",
+  "signs": "7-8",
+  "confidence": "high",
+  "id": "J03",
+  "reader": "K.P. Jayaswal",
+  "reading": "Śrīpūrṇṇavarmaṇaḥ",
+  "aksharas": "6-7",
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Ci-Aruteun",
+  "signs": "7-8",
+  "confidence": "high",
+  "id": "J04",
+  "reader": "H.B. Sarkar",
+  "reading": "Śrī Cirutrudeśa śrī",
+  "aksharas": 7,
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Rajghat seal",
+  "signs": "6-7",
+  "confidence": "high",
+  "id": "S02",
+  "reader": "R. Salomon",
+  "reading": "Sucitrarasabhājī",
+  "aksharas": 7,
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Rajghat seal",
+  "signs": "6-7",
+  "confidence": "high",
+  "id": "D01",
+  "reader": "S.V. Padigar",
+  "reading": "Avimukteśvaraḥ",
+  "aksharas": "6-7",
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Deogarh pillar",
+  "signs": "6-9",
+  "confidence": "low",
+  "id": "V01",
+  "reader": "M.S. Vats",
+  "reading": "Śrī Govinda",
+  "aksharas": 4,
+  "verdict": "not scored"
+ },
+ {
+  "inscription": "Deogarh pillar",
+  "signs": "6-9",
+  "confidence": "low",
+  "id": "M03",
+  "reader": "B.N. Mukherjee",
+  "reading": "Śrī Govindasya",
+  "aksharas": 5,
+  "verdict": "not scored"
+ }
+]
