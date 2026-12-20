@@ -35,6 +35,14 @@ def run(cfg):
                 tot += 1
                 ok += key.get(g) == m
     out["acc_unanchored"] = ok / tot
+    # same cipher decoded WITHOUT anchors, scored on the same (unanchored) tokens
+    r0 = S.decode(lm, cip, False, rng, restarts=6)
+    key0 = {g: r0.mains[int(np.argmax(r0.counts_m[:, g]))] for g in range(cip["G"])
+            if r0.counts_m[:, g].sum() > 0}
+    ok0 = sum(key0.get(g) == m for ms, gs in zip(cip["true_m"], cip["g"])
+              for m, g in zip(ms, gs) if m not in anchored)
+    out["acc_unanchored_noanchor"] = ok0 / tot
+    out["em_tok_acc_noanchor"] = S.evaluate(cip, key0)["tok_acc"]
     out["anchored_token_share"] = 1 - tot / sum(len(s) for s in cip["g"])
     out["secs"] = time.time() - t0
     return out
@@ -42,9 +50,9 @@ def run(cfg):
 
 if __name__ == "__main__":
     cfgs = [dict(lm=lm, n=n, noise="realistic", k=k, seed=s)
-            for lm, n, k, s in itertools.product(["broad", "cross"], [400, 800], [0, 3, 6, 10], range(3))]
+            for lm, n, k, s in itertools.product(["broad", "cross"], [400, 800], [3, 6, 10], range(3))]
     with Pool(4) as p, open(sys.argv[1], "w") as fh:
         for r in p.imap_unordered(run, cfgs):
             fh.write(json.dumps(r) + "\n"); fh.flush()
             print(r["lm"], r["n"], "k=", r["k"], "seed", r["seed"], "tok", round(r["em_tok_acc"], 2),
-                  "unanchored", round(r["acc_unanchored"], 2), "share", round(r["anchored_token_share"], 2), flush=True)
+                  "unanchored", round(r["acc_unanchored"], 2), "same-subset w/o anchors", round(r["acc_unanchored_noanchor"], 2), "share", round(r["anchored_token_share"], 2), flush=True)

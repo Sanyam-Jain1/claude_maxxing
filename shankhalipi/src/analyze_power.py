@@ -59,13 +59,14 @@ def figure(df, path):
             ax.fill_between(s.index, s["min"], s["max"], color=c, alpha=0.12, lw=0)
             ax.plot(s.index, s["mean"], color=c, lw=2, marker="o", ms=4,
                     solid_capstyle="round", label=LM_LABEL[lm])
-        for y, name in [(ceil, f"best possible {pct(ceil)}%"), (chance, f"chance {pct(chance)}%")]:
+        for y, name, x, ha in [(ceil, f"best possible {pct(ceil)}%", 92, "left"),
+                               (chance, f"chance {pct(chance)}%", 1650, "right")]:
             ax.axhline(y, color="#666666", lw=1.5, ls=(0, (6, 4)), zorder=0)
-            ax.text(1650, y + 0.015, name, color="#666666", ha="right", va="bottom", fontsize=8)
+            ax.text(x, y + 0.012, name, color="#666666", ha=ha, va="bottom", fontsize=8)
         ax.set_xscale("log")
         ax.set_xticks([100, 200, 400, 800, 1600])
         ax.set_xticklabels(["100", "200", "400", "800", "1600"])
-        ax.set_ylim(0, 1.05)
+        ax.set_ylim(0, 1.07)
         ax.set_yticks([0, .25, .5, .75, 1])
         ax.set_yticklabels(["0%", "25%", "50%", "75%", "100%"])
         ax.grid(axis="y", color="#eeeeee", lw=1)

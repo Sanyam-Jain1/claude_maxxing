@@ -1,6 +1,14 @@
 # Śaṅkhalipi (shell script): research brief and proposed plan
 
-Status: planning only. Nothing has been built yet. Date: 2026-12-20.
+Status (2026-12-20):
+- **Phase 0 done**: see [STEP1_POWER_ANALYSIS.md](STEP1_POWER_ANALYSIS.md). The result: the
+  corpus is large enough; the bottleneck is how well the language of the names is known.
+- **Source access**: see [SOURCES.md](SOURCES.md). Salomon's 1977–79 report (with plates),
+  his 1980/1982 Rajghat notes and 1983 Muṇḍeśvarī paper, and Mukherjee's own 1985 statement
+  of his method are openly available. Salomon 1982a/1986, Mukherjee 1983 and Sharma 1990 still
+  need a library.
+
+(The plan below was written before Phase 0; it is kept as written.)
 
 ## 1. What is actually known
 
