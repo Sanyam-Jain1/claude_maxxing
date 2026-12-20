@@ -331,7 +331,19 @@ publish sign tables or rules precise enough to test.
   Because Mukherjee also allows period and regional variation, they are more likely to go up.
 - **The Bharhut and Deogarh counts are our own, from published photographs.** Bharhut is
   moderate confidence and Deogarh low. Only the Barahat failure rests on Salomon's count
-  alone.
+  alone. To see how reliable such counts are, I counted signs blind on every plate in the
+  JAIH 12 scan before looking up Salomon's counts (`data/photo_catalogue.tsv`):
+  - **Explicit counts:** in two of the three cases where Salomon states a count, my range
+    contained it (Son-bhandar, Salihundam 14).
+  - **The miss:** for Kheri 23 I counted 7–9, and 7–8 on a sharper photograph, where
+    Salomon gives 6. I had counted detached ornament as signs.
+  - **Lower bounds:** all four of Salomon's lower bounds (references to the *n*-th
+    character) were consistent with my ranges.
+
+  My counts therefore lean high, if anything. For Bharhut 3 that makes Mukherjee's ten
+  signs even less likely. For Deogarh it means the true count may be nearer five, which
+  would bring *Śrī Govindasya* (5) back into range. That is one more reason the Deogarh
+  pillar needs a proper photograph.
 - **Some readings are known only through quotation.** Padigar's list (M08–M10) and the
   Singh readings had typesetting problems in the source. Those visibly corrupted were
   excluded. The Singh result still holds when every reading with an unusual letter sequence

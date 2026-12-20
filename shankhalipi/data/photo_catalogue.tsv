@@ -1,0 +1,38 @@
+# Openly accessible photographs and drawings of shell inscriptions (archive.org scans and open-access papers).
+# Images themselves are NOT stored in this repository; this file says where to find them.
+# Columns:
+#   source        publication and figure/plate
+#   location      archive.org identifier and PDF page, or DOI
+#   inscription   site and number (Salomon's numbering where known)
+#   checked       yes = we looked at the image; ref = known only from a reference in the text
+#   salomon_count  character count stated by Salomon (blank if none); "≥n" = he refers to the n-th character
+#   our_count     our blind count from the image (range), done before looking up Salomon's count; blank = not counted
+#   our_conf      confidence in our count: moderate / low / none
+#   note
+source	location	inscription	checked	salomon_count	our_count	our_conf	note
+JAIH 12 fig. 1	dli.calcutta.11690, PDF p. 231	Junagadh, Mai Gadhechi cave, no. 8	yes		6-8	low	two quartered circles beside the line may be symbols
+JAIH 12 fig. 2	dli.calcutta.11690, PDF p. 231	Junagadh, Khapra Kodia caves	yes		5-6	moderate
+JAIH 12 fig. 3	dli.calcutta.11690, PDF p. 232	Rajgir, chariot track, no. 13	yes		3-6	low	very faint
+JAIH 12 fig. 4	dli.calcutta.11690, PDF p. 232	Rajgir, chariot track, no. 38	yes		5-7	low	Salomon: first one or two characters obliterated
+JAIH 12 fig. 5	dli.calcutta.11690, PDF pp. 233-234 (duplicated page)	Rajgir, Son-bhandar cave, no. 41	yes	8 or 9 (≥7)	7-9	low	other inscriptions overlap on the same wall
+JAIH 12 fig. 6	dli.calcutta.11690, PDF pp. 233-234 (duplicated page)	Kheri (Shahkund), no. 23	yes	6	7-9	moderate	OVERCOUNT: Salomon (Festschrift 1983: 77) gives 6 (first 4 shared with Muṇḍeśvarī site C, which has 5). Our recount on the sharper Salomon & Revire 2023 fig. 5 (not blind to the first count, done before reading the Festschrift) gave 7-8: we counted detached ornament (a four-circle cluster, a final curl) as signs
+JAIH 12 figs. 7-8	missing from this scan	Kheri 34; Udayagiri 1	no			none
+JAIH 12 fig. 9	dli.calcutta.11690, PDF p. 235	Udayagiri, east wall	yes			none	general view
+JAIH 12 fig. 10	dli.calcutta.11690, PDF p. 235	Udayagiri 29 (one very large character)	yes	1		none	general view
+JAIH 12 fig. 11	dli.calcutta.11690, PDF p. 236	Eran 1	yes		6-8	low	also Salomon & Revire 2023 fig. 13
+JAIH 12 fig. 12	dli.calcutta.11690, PDF p. 236	Eran 5 and 6	yes			none	also Salomon & Revire 2023 fig. 4
+JAIH 12 fig. 13	dli.calcutta.11690, PDF p. 237	Eran 9	yes	≥6	7-9	moderate
+JAIH 12 fig. 14	dli.calcutta.11690, PDF p. 237	Salihundam 14	yes	6	6-8	moderate
+JAIH 12 fig. 15	dli.calcutta.11690, PDF p. 238	Kausambi 4-6	yes		6-7 (middle line)	low	also Salomon & Revire 2023 fig. 2
+JAIH 12 fig. 16	dli.calcutta.11690, PDF p. 238	Susuniya 5	yes	6 (sixth = last)	6-7	moderate	not blind
+JAIH 12 fig. 17	dli.calcutta.11690, PDF p. 239	Rajaona 4-6	yes		5-6 (middle line)	low
+JAIH 12 fig. 18	dli.calcutta.11690, PDF p. 239	Rajim 1	yes	≥6	7-9	low
+JAIH 12 fig. 19	dli.calcutta.11690, PDF p. 240	Prahladpur 1	yes	6		none	not counted (Salomon's count already known)
+JAIH 12 fig. 20	dli.calcutta.11690, PDF p. 240	Mathura slab (several)	yes			none
+Salomon & Revire 2023 fig. 1	doi:10.1556/062.2023.00338	Bharhut 3	yes	≥7	8-9	moderate	used in STEP2 length test
+Salomon & Revire 2023 figs. 2-7, 13	doi:10.1556/062.2023.00338	Kausambi; Lauriya-Araraj; Eran 5, 1; Kheri 23 (fig. 5, checked: sharp); Prahladpur 2; Chunar	ref				CC BY-NC; much sharper than the JAIH halftones
+Salomon & Revire 2023 figs. 8-10	doi:10.1556/062.2023.00338	Si Thep (Thailand), four faces	ref
+Salomon & Revire 2023 fig. 11	doi:10.1556/062.2023.00338	Muara Cianten (Pasir Muara), Java, rubbing	ref
+Sircar Festschrift (1983) pls. 1-7	sri-dinesacandrika-studies-in-indology-shri-d-c-si	Muṇḍeśvarī sites A-C and others	ref				Salomon's 'More New Inscriptions from Mundesvari'
+Vats 1952 (MASI 70) pl. XIII c	masi70guptatempleatdeogarhmadhosarupvats_754_x, PDF p. 80	Deogarh, Daśāvatāra temple pillar (Salomon's Deogarh 3)	yes		6-9	low	100-dpi halftone of a dark impression; Brāhmī line 'Govindasyedaṃ nāma' below
+JBBRAS NS 71 (1996): 182-187	jasb-volumes-71-for-1996	Ahmadpur rock shelters A-2 to A-16 (eye-copies)	yes			none	hand drawings by A.K. Singh, made with his reading in mind; not independent
