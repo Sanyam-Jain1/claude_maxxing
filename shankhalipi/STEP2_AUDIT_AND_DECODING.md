@@ -299,6 +299,20 @@ The material contains two near-bilinguals and several constraint sets.
    (Salomon 1983). These give within-text sign-variation data, which shows how much one sign
    varies between writers. That is exactly what the glyph test in section 3 has to assume.
 
+5. **Known internal repetition patterns.** Any reading of these inscriptions must reproduce
+   them. They are free of any assumption about sign values:
+
+   | Inscription | Signs | Repetition | Source |
+   |---|---|---|---|
+   | Bharhut 3 | 8–9 | sign 2 = sign 8 | Salomon, JAIH 12: 57 |
+   | Si Thep (Thailand) | 7 | sign 5 = sign 2; sign 6 = sign 3 without its subscript | Salomon & Revire 2023: 365–366 |
+   | Kheri 23 and Muṇḍeśvarī site C | 6 and 5 | first four signs identical (a name and its variant?); fifth differs | Salomon 1983: 77 |
+   | Mansar 1–10; Ajanta Cave 9 (two pillars); Kheri 5, 8, 30 | — | whole text repeated | Salomon, JAIH 11 |
+
+   A repeated sign inside one short name is informative. Only 12% of the 889 attested names
+   repeat a consonant at all, most often *n*, *k*, *v*, *d*, *r* and *s*. So a pattern like
+   Si Thep's rules out most candidate names, which a length match alone does not.
+
 ## 7. A test any future reading should pass
 
 Based on the above, I propose these minimum conditions before a shell reading is treated as
