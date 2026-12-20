@@ -1,0 +1,23 @@
+# Does a published shell-script reading repeat something already visible or known at its findspot?
+# echo: yes = the reading names the deity, king, object or place that the monument or an adjacent readable inscription already shows;
+#       no = it does not; weak = possible but the link is loose.
+# Salomon, JAIH 11-12 (1977-79), compared shell inscriptions with ADJACENT readable Brāhmī texts and found no pair that matched
+# (different lengths, different internal repetition); Salomon & Revire 2023: 361.
+reading_id	reading	context at findspot	echo	how
+M01	Śrī Mahendrāditya	stone horse attributed to Kumāragupta I's horse sacrifice (Mahendrāditya = Kumāragupta's title)	yes	names the king the object is already attributed to
+M02	Vicūrnita Śrīputra	carved beside a relief of a goat	yes	reading is a description of the adjacent relief ('a goat with auspicious marks')
+M03	Śrī Govindasya	Deogarh pillar, beside a Gupta Brāhmī line naming 'bhāgavata Govinda'; 'Sri Govinda' already printed for the shell line by Vats 1952: 28	yes	repeats the name in the adjacent Brāhmī text (Padigar 2010: 208 says the reading was inferred from it)
+M04	Bālapyāditya	Lala Bhagat pillar with Kārttikeya panels and a Brāhmī label 'Kumāravara'	yes	read as an epithet of Kārttikeya, the deity of the pillar
+M05	Vasratha tamtramayi	Lauriya Araraj Aśokan pillar	no
+M06a	Savacare 20 (or 80) phuva vucavo	Bharhut railing near the eastern gate	yes	'the Eastern festival', glossed as held near the eastern gate
+M07	anila-chamchala-sahaya-Mrig(anka)-Lalatat	bronze trident (Śiva's emblem)	yes	read as an epithet of Śiva; Mukherjee: 'the inscription is on a trident, a well known cognizance of that deity'
+J01	Pūrṇṇawarmma padam	beside footprints labelled in Brāhmī 'the two feet of King Pūrṇavarman'	yes	repeats the adjacent Brāhmī text
+J02	Çri Tji aroeg eun waca	boulder in the Ci-Aruteun river	yes	contains the river's name
+J03	Śrīpūrṇṇavarmaṇaḥ	as J01	yes	repeats the king's name from the adjacent Brāhmī text
+J04	Śrī Cirutrudeśa śrī	as J02	yes	contains the river/place name
+V01	Śrī Govinda	as M03	yes	taken from the adjacent Brāhmī text
+S02	Sucitrarasabhājī	Rajghat seal; reverse Brāhmī 'avimukteśvara-bhaṭṭārakaḥ' (not known to Salomon when he proposed the reading)	no	made without knowledge of the reverse
+D01	Avimukteśvaraḥ	as S02	yes	repeats the Brāhmī legend on the reverse
+M08	ridhi vuluvasa	Mathura, Kankali Tila (Jaina site)	no	
+M09	Taliṇṇasya	Rajaona/Chandimau pillar	no	
+M10	Jayantavṛttaṃ Savaragṛhayāvat	Susunia hill cave (the cave also bears the Brāhmī inscription of Candravarman with a wheel (cakra) emblem)	weak	'victorious wheel' recalls the wheel carved beside the Susunia Brāhmī record; not checked against a photograph
