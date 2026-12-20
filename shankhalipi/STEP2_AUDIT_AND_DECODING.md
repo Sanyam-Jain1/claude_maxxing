@@ -182,10 +182,21 @@ numeral counts as one sign. Sign counts are independent of the reader
 | Deogarh pillar | 6–9 (our rough estimate; poor photograph) | Vats: *Śrī Govinda*; Mukherjee: *Śrī Govindasya* | 4; 5 | not scored |
 
 **Further checks on these readings**
-- **Bharhut 3, sign identity.** Salomon notes that characters 2 and 8 are the same sign.
-  Mukherjee's 1985 reading puts *va* and *vu* there, which is consistent. His 1990 version
-  puts *va* and *phu* there, which is not. The alignment is uncertain, so this is a weak
-  check.
+- **Bharhut 3, sign identity.** Salomon (JAIH 12 Suppl.: 46–47, 57) identifies three of its
+  signs: characters 2 and 8 are the same graph (a semicircle with a loop below), character 6
+  is a bare circle, and character 7 is the "drop and loop". I aligned Mukherjee's akṣaras
+  with the signs one-to-one from the start, counting the numeral as one sign: *sa va ca re
+  [20] phu va vu …*. This gives:
+  - **Signs 2 and 8:** the same graph, read *va* and *vu*. Same consonant, different vowel,
+    so this is consistent.
+  - **Signs 2 and 7:** two different graphs, both read *va*. This is not consistent with an
+    abugida.
+  - **The 1990 version** puts *va* and *phu* on signs 2 and 8, which breaks even the first
+    check.
+
+  Mukherjee's reading has more akṣaras than the inscription has signs, so some alignment
+  other than one-to-one must be meant. He does not say which, so this check is suggestive
+  only.
 - **Khairigarh horse.** The reading passes on length. But the Brāhmī label on the same horse
   names *—dda Guttassa*, which is (Samu)dragupta, while the shell reading gives the title of
   Kumāragupta I. It matches the modern attribution of the horse to Kumāragupta's horse
@@ -304,7 +315,7 @@ The material contains two near-bilinguals and several constraint sets.
 
    | Inscription | Signs | Repetition | Source |
    |---|---|---|---|
-   | Bharhut 3 | 8–9 | sign 2 = sign 8 | Salomon, JAIH 12: 57 |
+   | Bharhut 3 | 8–9 | sign 2 = sign 8 | Salomon, JAIH 12 Suppl.: 46–47 |
    | Si Thep (Thailand) | 7 | sign 5 = sign 2; sign 6 = sign 3 without its subscript | Salomon & Revire 2023: 365–366 |
    | Kheri 23 and Muṇḍeśvarī site C | 6 and 5 | first four signs identical (a name and its variant?); fifth differs | Salomon 1983: 77 |
    | Mansar 1–10; Ajanta Cave 9 (two pillars); Kheri 5, 8, 30 | — | whole text repeated | Salomon, JAIH 11 |
