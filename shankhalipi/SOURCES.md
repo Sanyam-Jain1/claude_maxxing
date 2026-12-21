@@ -79,6 +79,35 @@ resolution than the PDF, so they give no extra plates, only better copies of 1�
 | Second scan of JAIH XI (file `H00290.pdf`, supplied by the user; 215 pp., ABBYY OCR) | Same content as `dli.calcutta.11689`: Salomon Part I, pp. 1–32, complete. The 12 plate pages in the volume belong to other articles. **No shell plates.** Its independent OCR may help where the archive.org text is garbled |
 | Leads in an AI search summary supplied by the user (2026-12-21) | `in.ernet.dli.2015.478644` is an unrelated Hindi novel (*Sahyadri ki Chattanein*, 1967), not JAIH. `in.ernet.dli.2015.169973` is JESI IX, already used. The Zenodo PDF of *Indian Epigraphy* (1998) is a copy of an in-copyright book uploaded by a third party, so we did not use it; its §2.5.3 is a two-page summary without sign values |
 
+## Image sweep (2026-12-21)
+
+All obtainable images were gathered into one local folder, `shankhalipi/images/`, with no
+filtering for quality. The folder is kept out of git because it holds copyrighted scans.
+`data/image_manifest.tsv` lists every file with its source, page or leaf, caption, size and md5.
+Plates seen for the first time in this sweep are also added to `data/photo_catalogue.tsv`.
+
+| Source | Images | New for this project |
+|---|---|---|
+| Kumar 2022 thesis (user upload) | 110 plate crops, 123 page renders, 327 unique embedded images (page frames and 1-px slivers dropped) | Embedded sign drawings of chapter 5 |
+| JAIH 12 (`dli.calcutta.11690`) | PDF images of pp. 229–242, the JP2 originals of leaves 227–241 (about 2× the PDF resolution), crops | JP2 copies. Leaf 0233 is a byte-identical duplicate of 0232, which is where figs. 7–8 went missing |
+| Sircar Festschrift 1983 (`sri-dinesacandrika-studies-in-indology-shri-d-c-si`), leaves 0427–0429 | pls. 1–7 | **Yes**: Muṇḍeśvarī shell slabs, sites A, B and C and the Patna Museum slab |
+| Asher & Gai (eds) 1985, *Indian Epigraphy: Its Bearing on the History of Art* (`mlhp_indian-epigraphy-its-bearing-on-the-history-of-art-edited-by-frederick-m-as`), leaves 0030–0033 | pls. 1–8 | **Yes**: pl. 7 (Khandagiri, sharp ASI photo); pl. 8 (Eran 5 and 6) |
+| JESI 7 (`jesi-vol-7`), leaf 0023 | Rajghat seal plate | Yes (the photo plate, not only the text) |
+| ASI 2003, *Rock Shelters of Bhimbetka*, leaf 0033 | photo | **Yes**: a painted shell inscription, cluster III F |
+| Prinsep, JASB 5 (1836) (`journalofasiatic05asia`), leaves 0415, 0419, 0587 | plates IX and XXIX | Yes: Traill's eye-copy of the Barahat trident line |
+| Vats 1952 (Deogarh); Singh 1996 (JBBRAS 71, Ahmadpur) | page images and crops | — |
+| Salomon & Revire 2023 | 20 embedded figures, 17 page renders | The user's upload of this paper is the same file (only the download stamp differs) |
+| Wikimedia Commons | site photos: Rajgir chariot tracks, Eran (Budhagupta pillar), Silhara caves, Badoh-Pathari Saptamātṛkā cave, Udayagiri cave 12, Susunia, Ci-Aruteun, Muara Cianten, Pasir Awi, Barabar | Yes (field photos, mostly CC licences; see `commons_info.json` in the folder) |
+
+Searched with no shell images found: the Indian Museum Bulletins (vols. 22, 32–34, 35, 1996),
+*Puratattva* 12 and 25, *ITIHAS*, JAIH 15, JESI 8–10, *Indian Archaeology* 1971–72, ARIE
+1946–47 and 1954–55, the Salihundam report (its shell slabs are mentioned but not illustrated),
+Cunningham/Beglar ASR vols. III, V, VII, XIII, XV–XVII and XIX (Chhita Likhni and the Rajim
+pillars are described, not drawn), and the two OAPEN books. *Buddhist Landscapes in Central India*
+(Shaw 2007) and *Aspects of Indian Art and Culture* are lending-only on archive.org, so they were not used.
+Wikimedia blocks full-size downloads from this environment (HTTP 429), so Commons images were
+fetched through `thumb.php` at up to 3840 px.
+
 ## Other open items
 
 - *Puratattva* 25 (1994–95), section "Shell-Script (Śaṅkha-lipi)": [archive.org/details/dli.ministry.29982](https://archive.org/details/dli.ministry.29982)

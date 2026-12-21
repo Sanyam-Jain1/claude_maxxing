@@ -16,6 +16,7 @@ Status (2026-12-20):
   the same inscription agree only at chance level unless they share a source; about 20–25 new
   usable shell photographs (mostly Muṇḍeśvarī), not the hundreds a decipherment needs. The
   sign inventory (Salomon 1982a, 1986) is in UW Special Collections, Salomon papers, Box 4.
+- **Image sweep** (SOURCES.md, 'Image sweep'): 875 images gathered locally, not filtered for quality and not in git, and listed in `data/image_manifest.tsv`. Plates new to this project: Muṇḍeśvarī shell slabs (Sircar Festschrift 1983, pls. 4–7), Khandagiri and Eran 5/6 (Asher & Gai 1985, pls. 7–8), the Rajghat seal plate, a painted inscription at Bhimbetka, Prinsep's Barahat eye-copy (1836), and Commons field photos (Silhara, Pasir Awi, Muara Cianten, Ci-Aruteun, Rajgir, Eran, a Deogarh pillar).
 
 (The plan below was written before Phase 0; it is kept as written.)
 
