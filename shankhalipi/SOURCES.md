@@ -59,6 +59,24 @@ The sweep ran 31 full-text queries ("shell inscription(s)", "shell character(s)"
 | *Epigraphia Indica* 22 (Jayaswal on Ci-Aruteun) | **FOUND** | archive.org `in.ernet.dli.2015.69621`, `in.gov.ignca.13301` | Jayaswal's reading is also quoted by Salomon, JAIH 12: 59–60 |
 | Salomon 1982a (Adyar Library Bulletin 46) | **NOT FOUND, rechecked** | archive.org holds only ALB vols 1–4, 6, 7, 9, 10, 45, 63, 80 and 83 | Still the main missing item |
 
+## Search for the 1980 book and its missing plates (2026-12-21)
+
+Salomon's *Shell Inscriptions* (Calcutta 1980) reprints the two JAIH reports. The text cites
+figs. 1–40, but the only scan (JAIH 12, `dli.calcutta.11690`) has plates 1–20, without 7–8.
+The item's JP2 originals (`H00291_jp2.zip`, 112 MB) have the same 242 pages at higher
+resolution than the PDF, so they give no extra plates, only better copies of 1–20.
+
+| Where searched | Result |
+|---|---|
+| archive.org metadata (title, author, all JAIH volumes; 27 items incl. Tamil Digital Library copies) | No copy of the 1980 book; no other scan of JAIH 11 or 12. JAIH 13 holds no shell plates |
+| archive.org full text (fig. 21–40 captions: "Lauriya-Araraj 2", "Bihar Sharif 2", "Tigwan 1", "Kanwar") | Only the known JAIH 11/12 scans |
+| Google / web (book title, publisher, PDF) | Catalogue entries only (Salomon's publication list; IGNCA bibliography) |
+| HathiTrust | Catalogue blocked from this environment (Cloudflare 403); the web search found no record |
+| Open Library; Google Books API | Not reachable / quota exceeded from this environment |
+| Shodhganga (Indian PhD theses) | **New:** Devendra Kumar, *Prācīn Bhārat meṁ Śaṅkha Lipi* (Hindi PhD thesis, BHU 2022, guide Suman Jain), [hdl.handle.net/10603/457533](http://hdl.handle.net/10603/457533). Open access, 12 files incl. `09_chapter5.pdf` (4.3 MB) and `10_annexures.pdf` (12 MB), likely plates. Download from here is blocked by the site's anti-bot check; it opens normally in a browser |
+| Sharma (ed.) 1990, *Studies in the Shell Script* | Not online. Book catalogues give "150 pp. + 50 plates" (MLBD Newsletter) |
+| Richard G. Salomon papers, UW Special Collections ([finding aid](https://archiveswest.orbiscascade.org/ark:80444/xv873808)) | Papers 1974–2016; the summary does not mention shell-inscription photographs; an enquiry would settle it |
+
 ## Other open items
 
 - *Puratattva* 25 (1994–95), section "Shell-Script (Śaṅkha-lipi)": [archive.org/details/dli.ministry.29982](https://archive.org/details/dli.ministry.29982)
