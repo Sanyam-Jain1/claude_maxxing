@@ -1,0 +1,176 @@
+# Openly accessible photographs and drawings of shell inscriptions (archive.org scans and open-access papers).
+# Images themselves are NOT stored in this repository; this file says where to find them.
+# Columns:
+#   source        publication and figure/plate
+#   location      archive.org identifier and PDF page, or DOI
+#   inscription   site and number (Salomon's numbering where known)
+#   checked       yes = we looked at the image; ref = known only from a reference in the text
+#   salomon_count  character count stated by Salomon (blank if none); "≥n" = he refers to the n-th character
+#   our_count     our blind count from the image (range), done before looking up Salomon's count; blank = not counted
+#   our_conf      confidence in our count: moderate / low / none
+#   note
+source	location	inscription	checked	salomon_count	our_count	our_conf	note
+JAIH 12 fig. 1	dli.calcutta.11690, PDF p. 231	Junagadh, Mai Gadhechi cave, no. 8	yes		6-8	low	two quartered circles beside the line may be symbols
+JAIH 12 fig. 2	dli.calcutta.11690, PDF p. 231	Junagadh, Khapra Kodia caves	yes		5-6	moderate
+JAIH 12 fig. 3	dli.calcutta.11690, PDF p. 232	Rajgir, chariot track, no. 13	yes		3-6	low	very faint
+JAIH 12 fig. 4	dli.calcutta.11690, PDF p. 232	Rajgir, chariot track, no. 38	yes		5-7	low	Salomon: first one or two characters obliterated
+JAIH 12 fig. 5	dli.calcutta.11690, PDF pp. 233-234 (duplicated page)	Rajgir, Son-bhandar cave, no. 41	yes	8 or 9 (≥7)	7-9	low	other inscriptions overlap on the same wall
+JAIH 12 fig. 6	dli.calcutta.11690, PDF pp. 233-234 (duplicated page)	Kheri (Shahkund), no. 23	yes	6	7-9	moderate	OVERCOUNT: Salomon (Festschrift 1983: 77) gives 6 (first 4 shared with Muṇḍeśvarī site C, which has 5). Our recount on the sharper Salomon & Revire 2023 fig. 5 (not blind to the first count, done before reading the Festschrift) gave 7-8: we counted detached ornament (a four-circle cluster, a final curl) as signs
+JAIH 12 figs. 7-8	missing from this scan	Kheri 34; Udayagiri 1	no			none
+JAIH 12 fig. 9	dli.calcutta.11690, PDF p. 235	Udayagiri, east wall	yes			none	general view
+JAIH 12 fig. 10	dli.calcutta.11690, PDF p. 235	Udayagiri 29 (one very large character)	yes	1		none	general view
+JAIH 12 fig. 11	dli.calcutta.11690, PDF p. 236	Eran 1	yes		6-8	low	also Salomon & Revire 2023 fig. 13
+JAIH 12 fig. 12	dli.calcutta.11690, PDF p. 236	Eran 5 and 6	yes			none	also Salomon & Revire 2023 fig. 4
+JAIH 12 fig. 13	dli.calcutta.11690, PDF p. 237	Eran 9	yes	≥6	7-9	moderate
+JAIH 12 fig. 14	dli.calcutta.11690, PDF p. 237	Salihundam 14	yes	6	6-8	moderate
+JAIH 12 fig. 15	dli.calcutta.11690, PDF p. 238	Kausambi 4-6	yes		6-7 (middle line)	low	also Salomon & Revire 2023 fig. 2
+JAIH 12 fig. 16	dli.calcutta.11690, PDF p. 238	Susuniya 5	yes	6 (sixth = last)	6-7	moderate	not blind
+JAIH 12 fig. 17	dli.calcutta.11690, PDF p. 239	Rajaona 4-6	yes		5-6 (middle line)	low
+JAIH 12 fig. 18	dli.calcutta.11690, PDF p. 239	Rajim 1	yes	≥6	7-9	low
+JAIH 12 fig. 19	dli.calcutta.11690, PDF p. 240	Prahladpur 1	yes	6		none	not counted (Salomon's count already known)
+JAIH 12 fig. 20	dli.calcutta.11690, PDF p. 240	Mathura slab (several)	yes			none
+Salomon & Revire 2023 fig. 1	doi:10.1556/062.2023.00338	Bharhut 3	yes	≥8	8-9	moderate	used in STEP2 length test
+Salomon & Revire 2023 figs. 2-7, 13	doi:10.1556/062.2023.00338	Kausambi; Lauriya-Araraj; Eran 5, 1; Kheri 23 (fig. 5, checked: sharp); Prahladpur 2; Chunar	ref				CC BY-NC; much sharper than the JAIH halftones
+Salomon & Revire 2023 figs. 8-10	doi:10.1556/062.2023.00338	Si Thep (Thailand), four faces	ref
+Salomon & Revire 2023 fig. 11	doi:10.1556/062.2023.00338	Muara Cianten (Pasir Muara), Java, rubbing	ref
+Sircar Festschrift (1983) pls. 1-7	sri-dinesacandrika-studies-in-indology-shri-d-c-si	Muṇḍeśvarī sites A-C and others	ref				Salomon's 'More New Inscriptions from Mundesvari'
+Vats 1952 (MASI 70) pl. XIII c	masi70guptatempleatdeogarhmadhosarupvats_754_x, PDF p. 80	Deogarh, Daśāvatāra temple pillar (Salomon's Deogarh 3)	yes		6-9	low	100-dpi halftone of a dark impression; Brāhmī line 'Govindasyedaṃ nāma' below
+JBBRAS NS 71 (1996): 182-187	jasb-volumes-71-for-1996	Ahmadpur rock shelters A-2 to A-16 (eye-copies)	yes			none	hand drawings by A.K. Singh, made with his reading in mind; not independent
+# Kumar 2022 rows: plates of D. Kumar, 'Prācīn Bhārat meṁ Śaṅkha Lipi' (PhD thesis, BHU 2022). note column = kind; grade; remarks.
+#   kind: shell / ordinary (box-headed or other readable script, not shell) / ornate (ornamented letters that are partly
+#   readable as ordinary script) / mixed / drawing / overview.  grade: A = sign units separable; B = partly; C = not usable.
+#   Kinds and grades are our judgement from the thesis scans (images about 700 px wide, halftone). No blind counts were made on
+#   these plates: for most of the inscriptions with a published count we had already read that count.
+Kumar 2022 pl. I.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 20 (thesis p. 213)	Akhnur (J&K)	yes			none	shell; grade C; inscribed boulder in a museum case; signs not separable
+Kumar 2022 pl. I.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 20 (thesis p. 213)	Mathura	yes			none	shell; grade C; fragment, several lines, faint
+Kumar 2022 pl. I.3	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 20 (thesis p. 213)	Deogarh, temple pillar	yes			none	shell; grade C; colour photo; the Brāhmī line below is visible; shell line too faint to segment (cf. Vats pl. XIII c)
+Kumar 2022 pl. I.4	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 20 (thesis p. 213)	Deogarh	yes			none	shell; grade B; B/W reproduction of a large rounded inscription (cf. Salomon's 'Deogarh 1', JAIH 12 fig. 30)
+Kumar 2022 pl. I.5	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 21 (thesis p. 214)	Khairigarh stone horse	yes			none	overview; grade C; whole horse
+Kumar 2022 pl. I.5.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 21 (thesis p. 214)	Khairigarh stone horse	yes			none	overview; grade C; hind quarter
+Kumar 2022 pl. I.5.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 21 (thesis p. 214)	Khairigarh stone horse	yes			none	drawing; grade A; Mukherjee's derivation drawing: inscription, 6 extracted signs, and 6 'Brāhmī' forms; signs 4, 5 and 6 are shown re-oriented ('=') and sign 1 has two alternative forms
+Kumar 2022 pl. I.6	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 21 (thesis p. 214)	Kauśāmbī pillar	yes			none	shell; grade B; two lines of looped signs beside a Brāhmī text
+Kumar 2022 pl. I.7	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 22 (thesis p. 215)	Pañcamukhī hill (painted)	yes			none	shell; grade B; one painted line
+Kumar 2022 pl. I.8	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 22 (thesis p. 215)	Pañcamukhī hill (painted)	yes			none	shell; grade B; two painted lines
+Kumar 2022 pl. I.9	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 22 (thesis p. 215)	Pañcamukhī hill (painted)	yes			none	shell; grade C; faint
+Kumar 2022 pl. I.10	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 22 (thesis p. 215)	Kāliñjar	yes			none	shell; grade B; one line
+Kumar 2022 pl. I.11	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 23 (thesis p. 216)	Prahlādpur pillar	yes			none	overview; grade C; pillar, no inscription visible
+Kumar 2022 pl. I.12	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 23 (thesis p. 216)	Rajghat seal, both faces	yes			none	shell; grade B; shell face and Brāhmī face; small
+Kumar 2022 pl. I.13	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 23 (thesis p. 216)	Rajghat pillars	yes			none	shell; grade C; three pillars; shell circles faint
+Kumar 2022 pl. I.14	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 23 (thesis p. 216)	Lala Bhagat pillar	yes			none	shell; grade B; estampage; 5 clear units plus 1-2 possible
+Kumar 2022 pl. II.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 24 (thesis p. 217)	Ahmadpur	yes			none	shell; grade B; rock shelter
+Kumar 2022 pl. II.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 24 (thesis p. 217)	Bharhut	yes			none	shell; grade A; dotted-outline line under a medallion edge
+Kumar 2022 pl. II.3	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 24 (thesis p. 217)	Bhimbetka (painted)	yes			none	shell; grade C; large painted circles
+Kumar 2022 pl. II.4	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 24 (thesis p. 217)	Bhopal, Umrao Dulha garden	yes			none	shell; grade B; one line, blurred
+Kumar 2022 pl. II.5	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 25 (thesis p. 218)	Bhopal State Museum	yes			none	shell; grade B; one line of small signs above loops
+Kumar 2022 pl. II.6	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 25 (thesis p. 218)	Eran pillar	yes			none	shell; grade C; pillar with Brāhmī; shell signs faint
+Kumar 2022 pl. II.7	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 25 (thesis p. 218)	Eran	yes			none	shell; grade B; shell signs in a vertical band beside another text
+Kumar 2022 pl. II.8	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 25 (thesis p. 218)	Eran	yes			none	shell; grade C; faint
+Kumar 2022 pl. II.9	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 26 (thesis p. 219)	Eran	yes			none	shell; grade A; large shell line with fan flourishes (cf. Salomon's Eran 1)
+Kumar 2022 pl. II.10	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 26 (thesis p. 219)	Makoria	yes			none	shell; grade A; one line
+Kumar 2022 pl. II.11	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 26 (thesis p. 219)	Sanchi	yes			none	shell; grade A; one line with large flourishes
+Kumar 2022 pl. II.12	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 26 (thesis p. 219)	Tigawa (Tigwan 1)	yes	7		none	shell; grade A; vertical, 7 units (Salomon: 7)
+Kumar 2022 pl. II.13	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 27 (thesis p. 220)	Udayagiri	yes			none	shell; grade B; one line with large loops
+Kumar 2022 pl. II.14	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 27 (thesis p. 220)	Udayagiri	yes			none	mixed; grade C; rock face with other carvings
+Kumar 2022 pl. II.15	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 27 (thesis p. 220)	Udayagiri	yes			none	shell; grade B; large loops
+Kumar 2022 pl. II.16	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 27 (thesis p. 220)	Bhāpel	yes			none	drawing; grade A; eye-copy, 7 units (Pandey's reading P01)
+Kumar 2022 pl. II.17	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 27 (thesis p. 220)	Surguja (painted)	yes			none	shell; grade C; rock shelter, faint
+Kumar 2022 pl. III.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 28 (thesis p. 221)	Rajgir, chariot track	yes			none	shell; grade B
+Kumar 2022 pl. III.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 28 (thesis p. 221)	Rajaona	yes			none	shell; grade B; B/W; one shell line under a Brāhmī line
+Kumar 2022 pl. III.3	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 28 (thesis p. 221)	Lauriya-Araraj	yes			none	shell; grade A; one line with two dotted circles above
+Kumar 2022 pl. III.4	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 28 (thesis p. 221)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.5	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 29 (thesis p. 222)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.6	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 29 (thesis p. 222)	Muṇḍeśvarī	yes			none	shell; grade B; Kumar reads 'citaṇa bhiti' (K03)
+Kumar 2022 pl. III.7	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 29 (thesis p. 222)	Muṇḍeśvarī	yes			none	ordinary; grade B; step with a small line of script, marked I-V
+Kumar 2022 pl. III.8	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 29 (thesis p. 222)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.9	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 30 (thesis p. 223)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.10	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 30 (thesis p. 223)	Muṇḍeśvarī	yes			none	shell; grade B; two lines, marked I and II
+Kumar 2022 pl. III.11	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 30 (thesis p. 223)	Muṇḍeśvarī	yes			none	shell; grade C; letters over-painted in modern white paint
+Kumar 2022 pl. III.12	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 30 (thesis p. 223)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.13	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 31 (thesis p. 224)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.14	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 31 (thesis p. 224)	Muṇḍeśvarī	yes			none	overview; grade C; temple courtyard, no inscription visible
+Kumar 2022 pl. III.15	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 31 (thesis p. 224)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.16	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 31 (thesis p. 224)	Muṇḍeśvarī	yes			none	overview; grade C; landscape
+Kumar 2022 pl. III.17	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 32 (thesis p. 225)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.18	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 32 (thesis p. 225)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.19	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 32 (thesis p. 225)	Muṇḍeśvarī	yes			none	overview; grade C; landscape
+Kumar 2022 pl. III.20	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 32 (thesis p. 225)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.21	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 33 (thesis p. 226)	Muṇḍeśvarī	yes			none	mixed; grade C
+Kumar 2022 pl. III.22	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 33 (thesis p. 226)	Muṇḍeśvarī	yes			none	ordinary; grade A
+Kumar 2022 pl. III.23	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 33 (thesis p. 226)	Muṇḍeśvarī	yes			none	ornate; grade B; large box-headed letters with flourishes; Singh/Kumar readings SG1, K04
+Kumar 2022 pl. III.24	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 33 (thesis p. 226)	Muṇḍeśvarī	yes			none	ornate; grade B; Kumar K05
+Kumar 2022 pl. III.25	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 33 (thesis p. 226)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.26	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 34 (thesis p. 227)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.27	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 34 (thesis p. 227)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.28	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 34 (thesis p. 227)	Muṇḍeśvarī	yes			none	ordinary; grade C
+Kumar 2022 pl. III.29	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 34 (thesis p. 227)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.30	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 34 (thesis p. 227)	Muṇḍeśvarī	yes			none	ordinary; grade A
+Kumar 2022 pl. III.31	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 34 (thesis p. 227)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.32	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 35 (thesis p. 228)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.33	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 35 (thesis p. 228)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.34	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 35 (thesis p. 228)	Muṇḍeśvarī	yes			none	mixed; grade B
+Kumar 2022 pl. III.35	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 35 (thesis p. 228)	Muṇḍeśvarī	yes			none	mixed; grade B
+Kumar 2022 pl. III.36	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 35 (thesis p. 228)	Muṇḍeśvarī	yes			none	ordinary; grade A
+Kumar 2022 pl. III.37	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 36 (thesis p. 229)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.38	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 36 (thesis p. 229)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.39	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 36 (thesis p. 229)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.40	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 36 (thesis p. 229)	Muṇḍeśvarī	yes			none	ornate; grade B; B/W composite with view of rock; Kumar K06
+Kumar 2022 pl. III.41	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 36 (thesis p. 229)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.42	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 36 (thesis p. 229)	Muṇḍeśvarī	yes			none	ornate; grade A
+Kumar 2022 pl. III.43	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 37 (thesis p. 230)	Muṇḍeśvarī	yes			none	ornate; grade B
+Kumar 2022 pl. III.44	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 37 (thesis p. 230)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.45	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 37 (thesis p. 230)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.46	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 37 (thesis p. 230)	Muṇḍeśvarī	yes			none	ordinary; grade B
+Kumar 2022 pl. III.47	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 37 (thesis p. 230)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.48	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 37 (thesis p. 230)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.49	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 38 (thesis p. 231)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.50	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 38 (thesis p. 231)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.51	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 38 (thesis p. 231)	Muṇḍeśvarī	yes			none	shell; grade B
+Kumar 2022 pl. III.52	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 38 (thesis p. 231)	Muṇḍeśvarī	yes			none	ornate; grade B
+Kumar 2022 pl. III.53	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 38 (thesis p. 231)	Muṇḍeśvarī	yes			none	ornate; grade B
+Kumar 2022 pl. III.54	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 39 (thesis p. 232)	Muṇḍeśvarī	yes			none	shell; grade B; museum slab, lines marked I-III
+Kumar 2022 pl. III.55	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 39 (thesis p. 232)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.56	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 39 (thesis p. 232)	Muṇḍeśvarī	yes			none	shell; grade B; B/W halftone, probably reprinted from an earlier publication
+Kumar 2022 pl. III.57	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 39 (thesis p. 232)	Muṇḍeśvarī	yes			none	shell; grade B; B/W halftone, probably reprinted
+Kumar 2022 pl. III.58	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 39 (thesis p. 232)	Muṇḍeśvarī	yes			none	shell; grade B; B/W, probably reprinted
+Kumar 2022 pl. III.59	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 39 (thesis p. 232)	Muṇḍeśvarī	yes			none	shell; grade B; B/W with scale, probably reprinted
+Kumar 2022 pl. III.60	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 40 (thesis p. 233)	Muṇḍeśvarī	yes			none	shell; grade B; B/W with scale, probably reprinted
+Kumar 2022 pl. III.61	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 40 (thesis p. 233)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.62	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 40 (thesis p. 233)	Muṇḍeśvarī	yes			none	shell; grade B; B/W, probably reprinted
+Kumar 2022 pl. III.63	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 40 (thesis p. 233)	Muṇḍeśvarī	yes			none	shell; grade A; B/W; signs of one repeated basic shape
+Kumar 2022 pl. III.64	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 40 (thesis p. 233)	Muṇḍeśvarī	yes			none	shell; grade B; B/W, probably reprinted
+Kumar 2022 pl. III.65	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 40 (thesis p. 233)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.66	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 41 (thesis p. 234)	Muṇḍeśvarī	yes			none	shell; grade C
+Kumar 2022 pl. III.67	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 41 (thesis p. 234)	Susuniyā cave	yes			none	shell; grade B; colour view of the cave wall with the long inscription
+Kumar 2022 pl. III.67.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 41 (thesis p. 234)	Susuniyā	yes			none	drawing; grade A; three-row drawing of the inscription (eye-copy and simplified forms)
+Kumar 2022 pl. III.68	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 41 (thesis p. 234)	Khandagiri, 'Dhyanaghar' cave	yes	7		none	shell; grade A; B/W; 7 units (Salomon: 7)
+Kumar 2022 pl. IV.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 42 (thesis p. 235)	Mansar	yes			none	drawing; grade A; eye-copies of Mansar nos. 1-3, dated 30-9-87
+Kumar 2022 pl. IV.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 42 (thesis p. 235)	Ajanta, pillar	yes			none	shell; grade B; vertical inscription on a pillar
+Kumar 2022 pl. IV.3	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 42 (thesis p. 235)	Bijak hill (Bairat)	yes			none	mixed; grade B; shell signs with an ordinary line above
+Kumar 2022 pl. V.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 43 (thesis p. 236)	Salihundam	yes			none	ordinary; grade B; ordinary letters on a slab, shell flourish faint
+Kumar 2022 pl. V.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 43 (thesis p. 236)	Salihundam	yes			none	ordinary; grade B; short line
+Kumar 2022 pl. VI.1	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 44 (thesis p. 237)	Ci-Aruteun (Java)	yes			none	overview; grade C; boulder
+Kumar 2022 pl. VI.2	BHU thesis (Shodhganga hdl 10603/457533), annexures PDF p. 44 (thesis p. 237)	Ci-Aruteun (Java)	yes			none	shell; grade A; chalked Brāhmī verse, footprints, and the shell line
+# Rows added 2026-12-21 from the image sweep (shankhalipi/images/, manifest in image_manifest.tsv). note column = kind; grade; remarks (same scale as the Kumar rows).
+#   Grades judged from the archive.org JP2 scans (about 2000 px per page). No blind counts made.
+Sircar Festschrift 1983 pls. 1-3	archive.org sri-dinesacandrika-studies-in-indology-shri-d-c-si, scan leaves 0427-0428	Muṇḍeśvarī, pilgrims' records behind the temple; site C	yes			none	ordinary; grade B; Brāhmī and 'decorative Brāhmī' (pl. 3), context for the shell slabs
+Sircar Festschrift 1983 pl. 4	archive.org sri-dinesacandrika-studies-in-indology-shri-d-c-si, scan leaf 0428	Muṇḍeśvarī site A	yes			none	shell; grade C; broken slab, only a few strokes
+Sircar Festschrift 1983 pl. 5	archive.org sri-dinesacandrika-studies-in-indology-shri-d-c-si, scan leaf 0428	Muṇḍeśvarī site B (large)	yes			none	shell; grade B; large ornate inscription with long flourishes
+Sircar Festschrift 1983 pl. 6	archive.org sri-dinesacandrika-studies-in-indology-shri-d-c-si, scan leaf 0429	Muṇḍeśvarī site C	yes	5		none	shell; grade A; sharp; Salomon's count 5 (see the Kheri 23 note above)
+Sircar Festschrift 1983 pl. 7	archive.org sri-dinesacandrika-studies-in-indology-shri-d-c-si, scan leaf 0429	Muṇḍeśvarī slab in Patna Museum	yes			none	shell; grade A; fragment, signs deeply cut
+Asher & Gai 1985 pls. 1-6	archive.org mlhp_indian-epigraphy-its-bearing-on-the-history-of-art-edited-by-frederick-m-as, scan leaves 0030-0032	Nāgārjunakoṇḍa F, Mandasor, Udaypur, Rājim (Śrīpūrṇāditya signature), Śravaṇa-Belgoḷa, Akhnur	yes			none	ornate; grade B; Salomon's ornate-Brāhmī comparison plates; pl. 4 (Rājim, hyper-ornate) and pl. 6 (Akhnur) are closest to shell
+Asher & Gai 1985 pl. 7	archive.org mlhp_indian-epigraphy-its-bearing-on-the-history-of-art-edited-by-frederick-m-as, scan leaf 0033	Khandagiri, Dhyānaghar cave	yes	7		none	shell; grade A; ASI photograph, sharper than Kumar III.68
+Asher & Gai 1985 pl. 8	archive.org mlhp_indian-epigraphy-its-bearing-on-the-history-of-art-edited-by-frederick-m-as, scan leaf 0033	Eran, Garuḍa pillar, nos. 5 and 6	yes			none	shell; grade B; very ornate (5) above, less ornate (6) below; same pair as JAIH 12 fig. 12
+JESI 7 Rajghat seal	archive.org jesi-vol-7, scan leaf 0023	Rajghat (Varanasi), clay seal	yes			none	shell; grade B; two impressions, one vertical line of signs; the only seal
+ASI 2003 Bhimbetka p. 33	archive.org ArchaeologicalSurveyOfIndiaRockSheltersOfBhimbetka2003, scan leaf 0033	Bhimbetka, cluster III F	yes			none	shell; grade C; painted, faded; captioned 'Sankha Lipi, fifth century'
+Prinsep JASB 5 (1836) pl. IX	archive.org journalofasiatic05asia, scan leaf 0419	Barahat trident	yes			none	drawing; grade A; Traill's eye-copy of the shell line (two rows of signs, signed 'Traill'), below the Nāgarī lines 1-3; Prinsep's text calls it no. III of pl. IX
+Prinsep JASB 5 (1836) pl. XXIX	archive.org journalofasiatic05asia, scan leaf 0587	Barahat and Gopeśvara tridents	yes			none	drawing; grade B; whole-object drawings
+Commons: Inscr_detail.jpg	commons.wikimedia.org/wiki/File:Inscr_detail.jpg (CC BY-SA 4.0)	Deogarh, pillar	yes			none	shell; grade B; colour photo of a pillar face with Brāhmī and a shell line; check whether it is the Daśāvatāra porch pillar
+Commons: Shell script inscription Buddhagupta pillar Eran (Cousens c. 1893)	commons.wikimedia.org (public domain)	Eran, Budhagupta pillar	yes			none	shell; grade C; old ASI photograph, inscription small in the upper right
+Commons: Mega symmetric patterns ... shell script on Buddhagupta pillar	commons.wikimedia.org (public domain; Cousens)	Eran, Budhagupta pillar	yes			none	shell; grade B; large ornamental flourishes plus a small line of signs
+Commons: Silhara Cave Shell script inscription, Durvasa, Sitamadi caves	commons.wikimedia.org (CC0)	Silhara (Silahara) caves, Anuppur, M.P.	yes			none	shell; grade A; sharp colour photo; other Silhara photos in the folder show further lines; whether Salomon listed this site is unchecked (his 1986 list is not available to us)
+Commons: Rajgir chariot-track set (15 photos, incl. Shankhalipi_Inscriptions.jpg)	commons.wikimedia.org (licence per file)	Rajgir, chariot tracks	yes			none	shell; grade B-C; several inscriptions in situ on the rock surface; cf. JAIH 12 figs. 3-4
+Commons: Pasir Awi set (12 photos)	commons.wikimedia.org (CC BY-SA 4.0)	Pasir Awi, Bogor, West Java	yes			none	shell; grade A; large curly signs, photos with scale; probably the third West Javan specimen (Salomon & Revire 2023 n. 9 names only Ciaruteun and, in the text, Muara Cianten)
+Commons: Muara Cianten set (5 photos incl. facsimile)	commons.wikimedia.org (licence per file)	Muara Cianten (Pasir Muara), West Java	yes			none	shell; grade B; stone in the river; cf. Salomon & Revire 2023 fig. 11 (rubbing)
+Commons: Ci-Aruteun set (22 photos incl. KITLV c. 1900 and a facsimile)	commons.wikimedia.org (various)	Ci-Aruteun, West Java	yes			none	shell; grade A-B; photos with 5 cm scale; the shell line is beside Pūrṇavarman's verse
+Commons: Badoh-Pathari Saptamātṛkā cave set (36 photos)	commons.wikimedia.org (CC0)	Badoh-Pathari, Vidisha, M.P.	yes			none	unknown; grade C; site photos; the Commons category text mentions shell inscriptions; we have not found them in the photos
+Commons: Udayagiri cave 12 set (6 photos)	commons.wikimedia.org (CC0)	Udayagiri (Vidisha), cave 12	yes			none	unknown; grade C; reliefs and walls; shell lines not obvious at thumbnail size

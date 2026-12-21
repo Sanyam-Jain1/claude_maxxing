@@ -1,0 +1,116 @@
+# Published readings of shell-script (śaṅkhalipi) inscriptions.
+# One row per published reading. Sources were checked against the archive.org scans listed in SOURCES.md.
+# Columns:
+#   id         our id
+#   reader     who proposed the reading
+#   pub        publication (short); see SOURCES.md for archive identifiers
+#   page       page in that publication
+#   site       find-spot / object
+#   label      the inscription's label in the publication, if given
+#   reading    the reading exactly as printed (diacritics as printed; source typesetting is imperfect)
+#   chars      number of characters the reader says the inscription has, if stated
+#   status     ok = usable; garbled = the printed reading is corrupted in the source itself
+#              (broken diacritic font), so it is kept for completeness but excluded from statistics;
+#              partial = reader gives only part of the inscription; secondhand = quoted in a later source
+#              and not the reader's own publication (excluded from statistics);
+#              quoted = the reader's own reading, known to us only through a faithful later quotation (included);
+#              variant = a later printed form of a reading already counted under another id (excluded)
+#   note
+id	reader	pub	page	site	label	reading	chars	status	note
+M01	B.N. Mukherjee	JAIH 15 (1985)	31	Lucknow State Museum, stone horse (back)		Śrī Mahendrāditya		ok	first claimed decipherment, March 1983 (DSS 1983); read as title of Kumāragupta I
+M02	B.N. Mukherjee	JAIH 15 (1985)	31	Lucknow State Museum, stone horse (hip, beside goat relief)		Vicūrnita Śrīputra		ok	"tentative"; glossed 'a goat with auspicious marks'
+M03	B.N. Mukherjee	JAIH 15 (1985)	31	Deogarh, temple pillar		Śrī Govindasya		ok
+M04	B.N. Mukherjee	JAIH 15 (1985)	32, 37	Lala Bhagat pillar		Bālapyāditya		ok	used to date the script to the early 1st c. AD
+M05	B.N. Mukherjee	JAIH 15 (1985)	32	Lauriya Araraj pillar		Vasratha tamtramayi		ok	'a lady Vasratha connected with the Tantra'
+M06a	B.N. Mukherjee	JAIH 15 (1985)	32	Bharhut, railing pillar below medallion 181 (Indian Museum)	Bharhut 3	Savacare 20 (or 80) phuva vucavo		ok	= saṃvatsare 20 (or 80) pūrva-utsavaḥ; numeral itself left open between 20 and 80
+M06b	B.N. Mukherjee	Sharma (ed.) 1990: 26	26	Bharhut, railing pillar (same inscription as M06a)	Bharhut 3	Savachare 90 phuva phuchavo		variant	quoted by Salomon & Revire 2023: 361 n.6 and by A.K. Singh, JBBRAS 71 (1996): 166; numeral now 90, last word changed
+M07	B.N. Mukherjee	IMB 32-34 (1997-99)	(Prinsep article)	Barahat (Uttarkashi), bronze trident shaft; Prinsep JASB 5 (1836) pl. IX no. III		anila-chamchala-sahaya-Mrig(anka)-Lalatat		ok	'from the One whose forehead has the moon and who is a companion of the moving wind' (Śiva). The Nāgarī inscription on the same trident names a prince 'Anila/Aneka Malla' (Prinsep JASB 5: 485)
+S01	R. Salomon	Sircar Festschrift (1983)	(pl.)	(see Festschrift)		Mahāgṛhyaśruti		ok	explicitly tentative; 'needless to say, however, the reading...' (Festschrift text)
+A01	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur rock-shelter A-2		Gajachachuvoraja		ok
+A02	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-2		Majamijachu		ok
+A03	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-2		Cacyurlhaicura		ok
+A04	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-2		Jaṣāthyā		ok
+A05	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-2		Jaḍa-bhala		ok
+A06	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-3		Rakhaitivirhvalhilla		ok
+A07	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-3		Iyaurkhadiradhaṛidhya		ok
+A08	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-3		Saiṇutarā		ok
+A09	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-3		Salhilavyarausa	7	ok
+A10	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-5		Vasaujjathayatajatata	9	ok
+A11	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-6		Jiga	2	partial
+A12	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-6		Teksskitsts		garbled
+A13	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-6		Tekserenasrerthsrii	6	garbled
+A14	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-6		Cahataśāyījākṣa	7	ok
+A15	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-6		cajauviksa	5	partial
+A16	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Sasavaira vyajagala		ok
+A17	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Śrīnavariilya	5	ok
+A18	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Ohsthotrimcsrs		garbled
+A19	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Jariyikalipara		ok
+A20	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		kbecskenoo		garbled
+A21	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Soulhlhajagakha		ok
+A22	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Carugaṁdhyāratājajaraja		ok
+A23	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Acharava		ok
+A24	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Ṛitādhakyarathya		ok
+A25	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Caruvaravolha		ok
+A26	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Gihelalachakagata		ok
+A27	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		bhaila		ok
+A28	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Dhiga(/da		garbled
+A29	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Chachojagarusa-ha		ok
+A30	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7		Dhanalahu		ok
+A31	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7 (ceiling)		Tavavanavararavojalkarakhi		ok
+A32	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7 (ceiling)		pākhanā		ok
+A33	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7 (ceiling)		Ssretbsk»		garbled
+A34	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7 (ceiling)		Va,sapave		ok
+A35	A.K. Singh	JBBRAS 71 (1996)	176	Ahmadpur A-7 (ceiling)		Sagillasa		ok
+A36	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8	A8.36?	Utharaṇiuthavya		ok	A-8 readings are given 'in sequential order from left to right' with 13 eye-copies (pp. 171-173)
+A37	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Jsrsqo		garbled
+A38	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Vibhaiśāvigya		ok
+A39	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Ṛithīrāghavāya		ok
+A40	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Chakarakheka		ok
+A41	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		nabhathaigutari/ha		garbled
+A42	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Vidhathiśogāsetā		ok
+A43	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Śri thai		ok
+A44	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Giravatha		ok
+A45	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Ssddhysremv« (ts)		garbled
+A46	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Khiṣoṇī dhīvāta		ok
+A47	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		Vakhākhegīta		ok
+A48	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-8		tajavatakha		ok
+A49	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-9		RakatavyaSana		ok	A-9: the author's explicitly 'so-called Shell script' group
+A50	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-9		Vaiśākhathā		ok
+A51	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-9		Vavāgaikyatiṭha		ok
+A52	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-9		Śatāsrīvāja		ok
+A53	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-9		mtbtv«		garbled
+A54	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-9		Sigaravaksa		ok
+A55	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-15		nethirsvivs		garbled
+A56	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur between A-15 and A-16		Garaka		ok
+A57	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16	A16.59?	ḷhaga ca na chavaravaite		ok	A-16 readings 'in order of their position from left to right'; 12 eye-copies A16.59-A16.70 (pp. 174-175)
+A58	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Varadhivenurabha		ok
+A59	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		ra rakavaite		ok
+A60	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Khathakhukhurahya		ok
+A61	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Jase ce-trs		garbled
+A62	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Carethivara		ok
+A63	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		KhichahiJharadhavya		ok
+A64	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Bhikhorava		ok
+A65	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Bāhumūla		ok
+A66	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		RaksavidhetiJsuta		garbled
+A67	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Vakharata		ok
+A68	A.K. Singh	JBBRAS 71 (1996)	177	Ahmadpur A-16		Vimatuja		ok
+J01	H. Kern	letter, Notulen Bat. Gen. 47 (1909): 187 n.1	187	Ci-Aruteun (Java), boulder below footprints of Pūrṇavarman		Pūrṇṇawarmma padam		secondhand	private letter; quoted by Salomon, JAIH 12 (1978-79): 60. Salomon: the inscription has 7 characters
+J02	J.L.A. Brandes	cited in Vogel 1925: 24	24	Ci-Aruteun (Java)		Çri Tji aroeg eun waca		secondhand	'the blessed lord of the Tji aroeg eun' (the river name); quoted by Salomon, JAIH 12: 60
+J03	K.P. Jayaswal	EI 22 (1933-34): 4-5	4-5	Ci-Aruteun (Java)		Śrīpūrṇṇavarmaṇaḥ		secondhand	repeats the king's name from the adjacent Brāhmī inscription; 6 aksaras for 7 characters (3rd read as n + virāma). Dismissed by Salomon, JAIH 12: 59-60
+J04	H.B. Sarkar	Corpus of the Inscriptions of Java I (1971): 4	4	Ci-Aruteun (Java)		Śrī Cirutrudeśa śrī		secondhand	'the prosperity of the blessed land Cirutru'; quoted by Salomon, JAIH 12: 60-61
+R01	R. Subrahmanyam	ITIHAS (J. Andhra Pradesh Archives) [vol. ?], c. 1980 (archive.org aclarch00005a5)	22	pillared hall S of the Kārttikeya temple (Nagarjunakonda area, per the article context)		gagagoraga		partial	"important letters that could be deciphered are in vertical series"; taken as marks of nomad votaries
+M08	B.N. Mukherjee	quoted in Padigar 2010 (Gunamadhura, archive.org bmshri.gunamadhura0000drpv)	210	Mathura, Kankali Tila		ridhi vuluvasa		quoted	Padigar lists it among Mukherjee's further readings (Kannada transliteration ರಿಧಿ ವುಲುವಸ)
+M09	B.N. Mukherjee	quoted in Padigar 2010	210	Rajaona / Chandimau pillar, Bihar (Indian Museum, Kolkata)		Taliṇṇasya		quoted	
+M10	B.N. Mukherjee	quoted in Padigar 2010	210	Susunia hill cave, West Bengal		Jayantavṛttaṃ Savaragṛhayāvat		quoted	glossed 'the victorious wheel leads to the abode of Śavara'
+M03b	B.N. Mukherjee	quoted in Padigar 2010	210	Deogarh, temple pillar (same inscription as M03)		Śrī Govinna		variant	Prakrit form of M03; Padigar (p. 208) says the Deogarh shell reading was inferred from the Brāhmī line beside it
+V01	M.S. Vats	MASI 70 (1952)	28	Deogarh, Daśāvatāra temple, left porch pillar, south face; Vats pl. XIII c		Śrī Govinda		ok	earliest published 'reading'; printed directly above the adjacent Gupta Brāhmī text ([śrīmataḥ Ke]śa[ra]pura-svāmi-pādīya-bhāgavata-Govindasyedaṃ nāma, Chhabra's reading), from which it is evidently taken. Chhabra (n. ibid.): 'idaṃ nāma' refers to the shell-script line
+S02	R. Salomon	JESI 7 (1980): 6-7; JESI 9 (1982): 26-28	6-7	Rajghat (Varanasi), two-sided stone seal, Bharat Kala Bhavan no. 434		Sucitrarasabhājī	7	ok	'tentative'; made from a photograph before Salomon saw the Brāhmī 'avimukte[śva]ra-bhaṭṭārakaḥ' on the reverse (JESI 9)
+D01	S.V. Padigar	Gunamadhura (2010)	209	Rajghat seal (as S02)		Avimukteśvaraḥ		ok	Padigar's suggestion; repeats the Brāhmī legend on the reverse. Salomon (JESI 9: 27-28) had already tested this alignment and rejected it on per-sign diacritic evidence
+K01	D. Kumar	Kumar, BHU PhD thesis (2022)	132-133	Tigawa (Tigwan), Kaṅkālī Devī temple, entrance, 2nd pillar from left (= Salomon's Tigwan 1)	pl. II.12	Ca vṛtte bhavanam	7	ok	sign by sign: ca, va (vṛ), te, bha, va, na, ma; glossed as an instruction to circumambulate the shrine. Salomon JAIH 12: 56-58 puts the 'double curl' at sign 4 (read bha) and the 'shell' at sign 5 (read va)
+K02	D. Kumar	Kumar, BHU PhD thesis (2022)	133-134	Lala Bhagat pillar (same inscription as M04)	pl. I.14 (estampage)	vi bhu tā rya tā tā dhya		ok	printed syllable by syllable; Kumar does not mention Mukherjee's Bālapyāditya (M04) in the text, though Mukherjee's Rūpāñjali note on the pillar is in his bibliography
+K03	D. Kumar	Kumar, BHU PhD thesis (2022)	135	Muṇḍeśvarī, broken slab below the steps, near a Gaṇeśa image	pl. III.6	citaṇa bhiti		ok	
+K04	D. Kumar	Kumar, BHU PhD thesis (2022)	135	Muṇḍeśvarī	pl. III.23	yaśoyaghatha		ok	explicit revision of SG1 (Singh): Kumar drops the i-mātrā on sign 1, the r-conjuncts on signs 3-4 and the ai-mātrā. The photograph shows large box-headed letters with flourishes, i.e. an ornate inscription partly in ordinary script, not a typical shell inscription
+K05	D. Kumar	Kumar, BHU PhD thesis (2022)	135	Muṇḍeśvarī, below K04, written in the opposite direction	pl. III.24	cetyantyo yant bhūta		garbled	printed across a line break as 'cetyantyo / yant bhūta'; the virāma before the space suggests a typesetting fault
+K06	D. Kumar	Kumar, BHU PhD thesis (2022)	135	Muṇḍeśvarī, lower part of a slab	pl. III.40	satyosatya		ok	
+SG1	A.K. Singh	quoted in Kumar, BHU PhD thesis (2022)	135	Muṇḍeśvarī (same inscription as K04)	pl. III.23	yiśaurtharyaighatha		secondhand	Kumar: 'Prof. Arvind Singh'; no publication cited
+P01	S.K. Pandey	quoted in Kumar, BHU PhD thesis (2022)	50 n.109	Bhāpel (Sagar district, M.P.)	pl. II.16 (drawing)	Śrīmān Ravicandra	7	secondhand	Kumar cites Pandey, 'Shell inscriptions in the rock shelters of M.P.', in Sharma (ed.) 1990: 127; Kumar says seven characters, very worn

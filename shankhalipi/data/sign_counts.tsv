@@ -1,0 +1,21 @@
+# Independent sign counts for shell inscriptions that have a published reading.
+# A count is "independent" when it comes from someone other than the reader, or from our own look at a photograph.
+# Columns:
+#   inscription   our label
+#   count_lo, count_hi   range of main characters (signs) in the inscription
+#   source        where the count comes from
+#   confidence    high = stated by an epigraphist who examined the stone or a good photograph;
+#                 moderate = our own count from a published photograph;
+#                 low = photograph too poor to count reliably (not used for pass/fail)
+#   readings      ids in readings.tsv that claim to read this inscription
+#   note
+inscription	count_lo	count_hi	source	confidence	readings	note
+Barahat trident	6	6	Salomon, JAIH 11 (1977-78): site no. 'Uttarkashi'; both trident inscriptions have six characters	high	M07	Prinsep JASB 5 (1836) pl. IX no. III; Mukherjee reads one of the two
+Bharhut 3	8	9	our count from Salomon & Revire 2023 fig. 1 (photograph); Salomon, JAIH 12 Suppl.: 46-47, refers to its 8th character (same sign as the 2nd)	moderate	M06a	Mukherjee's reading contains a numeral; counted here as one sign
+Khairigarh horse	6	6	Salomon, JAIH 11: six characters (one inscription known to him)	high	M01	the stone horse now in the Lucknow State Museum
+Ci-Aruteun	7	8	Salomon, JAIH 12: 60 (seven); Padigar 2010: 209 ('about eight')	high	J01,J03,J04	J02 (Brandes) is in Dutch spelling and is not scored
+Rajghat seal	6	7	Salomon, JESI 9 (1982): 26-27, from the seal itself (7, or 6 if the looped vertical is an appendage)	high	S02,D01	Brāhmī on the reverse has 10 akṣaras
+Deogarh pillar	6	9	our estimate from Vats 1952 pl. XIII c (100-dpi scan of a halftone of a dark impression)	low	V01,M03	sign boundaries cannot be fixed on the only published photograph; not scored
+Tigwan 1	7	7	Salomon, JAIH 11 (1977-78), site 'Tigwan': 'seven characters'; Kumar 2022: 132 also seven	high	K01	vertical inscription; the photograph in Kumar pl. II.12 shows 7 units
+Lala Bhagat	5	7	our count from the estampage in Kumar 2022 pl. I.14 (593 px wide halftone)	low	M04,K02	5 clear units plus one or two possible small signs at the ends; not scored
+Bhapel	7	7	Kumar 2022: 50 ('seven characters'); the drawing in his pl. II.16 shows 7 units	moderate	P01	the drawing is an eye-copy, not a photograph

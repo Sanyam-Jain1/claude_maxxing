@@ -1,0 +1,43 @@
+# Shell-script sites and counts as reported by R. Salomon, "Shell Inscriptions: Preliminary Report", JAIH 11 (1977-78) and 12 (1978-79), Part II.
+# Extracted from the archive.org OCR (dli.calcutta.11689 / 11690) and checked against the running text.
+# This is Salomon's 1976-77 field count. Later totals: ~640 inscriptions from 67 sites (Salomon 1986), >= 800 overall (Salomon & Revire 2023).
+# n = number of shell inscriptions Salomon reports at the site ("min" = he gives a lower bound).
+# figs = figures of the report that show this site (JAIH 12 plates; figs 1-20 are printed in the archive.org scan of JAIH 12; figs 7-8 are missing from that scan; higher figure numbers are cited in the text but not printed there).
+no	site	district/state	n	bound	notes	figs
+1	Junagadh (Mai Gadhechi, Khapra Kodia, Uparkot)	Gujarat	80	exact	three places, numbered consecutively; the largest site	1, 2
+2	Rajgir (Chariot Tracks, Son-bhandar, others)	Bihar	44	exact	"more than at any other site except Junagadh"	3, 4, 5
+3	Kheri, Shahkund	Bhagalpur, Bihar	34	exact	nos. 5, 8 and 30 appear to have the same reading; no. 23 nearly matches Mundesvari site C (Salomon 1983)	6
+4	Udayagiri	Vidisha, M.P.	30	min	"no less than 30"; includes several huge inscriptions	9, 10
+5	Eran	Sagar, M.P.	14	exact	nos. 1-9 on the Garuda pillar with the Budhagupta inscription	11, 12, 13
+6	Salihundam	Srikakulam, A.P.	14	exact	of nearly 40 short inscriptions at the site	14
+7	Mansar	Nagpur, Maharashtra	10	exact	"they all seem to repeat the same text"	
+8	Kausambi (Asokan pillar)	Allahabad, U.P.	7	exact		15
+9	Susuniya	Bankura, W. Bengal	6	exact		16
+10	Rajaona	Monghyr, Bihar	6	exact	on a pair of carved pillars	17
+11	Rajim	Raipur, Chhattisgarh	6	exact	nos. 1-3 Rajivalochana temple, 4-6 Rajeshwar temple	18
+12	Prahladpur (pillar now at Sanskrit University, Varanasi)	Gazipur, U.P.	6	exact	no. 1 six characters; no. 2 eight characters	19
+13	Mathura slab (U.P. State Museum, Lucknow)	U.P.	6	exact	complete and fragmentary, on one slab from Kankali Tila	20
+14	Vaisali (Mauryan pillar)	Bihar	5	exact
+15	Bharhut (now Indian Museum, Calcutta)	Satna, M.P.	3	exact	no. 3 below medallion: Mukherjee's 'year 20/80/90' reading
+16	Calcutta Museum slab (provenance unknown)		3	exact	no. 1 five characters; no. 2 five or six visible; no. 3 three and a half visible
+17	Lauriya-Araraj (Asokan pillar)	E. Champaran, Bihar	3	exact	no. 1: six or seven very small central characters
+18	Bihar Sharif (Gupta pillar)	Nalanda, Bihar	3	exact
+19	Deogarh	Jhansi, U.P.	3	exact	no. 1 seven characters; no. 2 a single character; no. 3 on a separate pillar (Vats 1952 pl. xiii c)
+20	Ajanta	Aurangabad, Maharashtra	3	exact	occasional repetition of the same text
+21	Sanchi (Asokan pillar)	Raisen, M.P.	2	exact
+22	Tigwan (Gupta temple)	Jabalpur, M.P.	2	exact	no. 1 seven characters
+23	Uttarkashi / Barahat (brass trident)	Uttarkashi, Uttarakhand	2	exact	both six characters; only metal specimens; first published by Prinsep (JASB 5, 1836)
+24	Khandagiri (Dhyanaghar cave)	Puri, Odisha	1	exact	seven characters; the only Odisha example
+25	Chunar (Durga Kho cave)	Mirzapur, U.P.	1	exact
+26	Deo Baranark (Sun temple pillar)	Bhojpur, Bihar	1	exact
+27	Kanwar	Dhamtari, Chhattisgarh	1	exact
+28	Khairigarh stone horse (U.P. State Museum, Lucknow)	Kheri, U.P.	1	exact	six characters; Brahmi label on the neck '-dda Guttassa'; Mukherjee's 'Sri Mahendraditya'
+29	Topra pillar (Firoz Shah Kotla, Delhi)	Delhi	1	exact	six characters
+30	Meerut pillar (Delhi Ridge)	Delhi	1	exact
+31	Barauni (Gopesvara temple)	M.P.	1	exact	badly worn
+32	Bhitari (Skandagupta pillar)	Gazipur, U.P.	1	exact	four characters
+33	Makoria (rock shelter)	M.P.	2	exact	"apparently constituting two separate inscriptions"
+34	Ci-Aruteun	West Java, Indonesia	1	exact	seven characters; four rival readings (see readings.tsv J01-J04)
+35	Allahabad pillar (from Kausambi)	Allahabad, U.P.	1	exact	five characters; Prinsep JASB 6 (1837) pl. LVI no. 16
+36	Besnagar (railing pillars)	Vidisha, M.P.	3	min
+37	Nagarjuni caves	Gaya, Bihar	2	exact	Prinsep JASB 6 (1837) pl. XXXV nos. 9-10
