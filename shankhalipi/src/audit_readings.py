@@ -97,6 +97,9 @@ def load_readings(path: Path):
             n = norm_word(w)
             if n and units_of(n)[0] is not None:
                 words.append(n)
+        # a reading printed syllable by syllable ("vi bhu tā ...") is one word, not several
+        if len(words) >= 3 and all(len(units_of(w)[1]) == 1 for w in words):
+            words = ["".join(words)]
         f["words"] = words
         rows.append(f)
     return rows
@@ -222,6 +225,8 @@ def main() -> None:
         "mukherjee": [w for r in rows if r["reader"].startswith("B.N.") for w in r["words"]],
         "singh_ahmadpur": [w for r in rows if r["reader"].startswith("A.K.") for w in r["words"]],
         "salomon_tentative": [w for r in rows if r["reader"] == "R. Salomon" for w in r["words"]],
+        # D. Kumar's readings (BHU thesis 2022); kept apart so the earlier groups are unchanged
+        "kumar_2022": [w for r in rows if r["reader"] == "D. Kumar" for w in r["words"]],
     }
     groups["all_mukherjee_method"] = groups["mukherjee"] + groups["singh_ahmadpur"]
 
@@ -302,7 +307,7 @@ def main() -> None:
     from scipy import stats
     hl = [(len(phonemes(w)), x) for w, x in zip(held_w, held)]
     res["length_matched"] = {}
-    for g in ("mukherjee", "singh_ahmadpur", "all_mukherjee_method"):
+    for g in ("mukherjee", "singh_ahmadpur", "all_mukherjee_method", "kumar_2022"):
         pcts = []
         for w, x in zip(groups[g], res[g]):
             n = len(phonemes(w))
@@ -319,7 +324,7 @@ def main() -> None:
         g: {"vs_names": stats.mannwhitneyu(res[g], held, alternative="greater").pvalue,
             "vs_prakrit": stats.mannwhitneyu(res[g], res["prakrit_vs_sanskrit_lm"], alternative="greater").pvalue,
             "vs_shuffled": stats.mannwhitneyu(res[g], res["random_shuffled"], alternative="two-sided").pvalue}
-        for g in ("mukherjee", "singh_ahmadpur", "all_mukherjee_method")}
+        for g in ("mukherjee", "singh_ahmadpur", "all_mukherjee_method", "kumar_2022")}
     # name-length check: per-phoneme entropy vs length among held-out names
     res["names_len_xent_spearman"] = stats.spearmanr([m for m, _ in hl], [y for _, y in hl]).statistic
     json.dump(res, open(a.out, "w"), indent=1, default=list)
@@ -328,10 +333,10 @@ def main() -> None:
         return f"median {pct(xs, .5):.2f}  IQR {pct(xs, .25):.2f}-{pct(xs, .75):.2f}  n={len(xs)}"
     print("cross-entropy, bits/phoneme")
     for k in ("names_heldout", "prakrit_vs_sanskrit_lm", "mukherjee", "singh_ahmadpur", "salomon_tentative",
-              "all_mukherjee_method", "random_shuffled", "random_uniform"):
+              "kumar_2022", "all_mukherjee_method", "random_shuffled", "random_uniform"):
         print(f"  {k:24s} {summ(res[k])}")
     q95 = pct(held, 0.95)
-    for g in ("mukherjee", "singh_ahmadpur"):
+    for g in ("mukherjee", "singh_ahmadpur", "kumar_2022"):
         xs = res[g]
         print(f"  {g}: share above the 95th pct of held-out names ({q95:.2f}): {sum(x > q95 for x in xs)}/{len(xs)}")
     print("aspirate share", {k: round(v, 3) for k, v in res["aspirate_share"].items()},

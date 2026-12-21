@@ -98,5 +98,45 @@
   "reading": "Śrī Govindasya",
   "aksharas": 5,
   "verdict": "not scored"
+ },
+ {
+  "inscription": "Tigwan 1",
+  "signs": "7",
+  "confidence": "high",
+  "id": "K01",
+  "reader": "D. Kumar",
+  "reading": "Ca vṛtte bhavanam",
+  "aksharas": "6-7",
+  "verdict": "pass"
+ },
+ {
+  "inscription": "Lala Bhagat",
+  "signs": "5-7",
+  "confidence": "low",
+  "id": "M04",
+  "reader": "B.N. Mukherjee",
+  "reading": "Bālapyāditya",
+  "aksharas": 5,
+  "verdict": "not scored"
+ },
+ {
+  "inscription": "Lala Bhagat",
+  "signs": "5-7",
+  "confidence": "low",
+  "id": "K02",
+  "reader": "D. Kumar",
+  "reading": "vi bhu tā rya tā tā dhya",
+  "aksharas": 7,
+  "verdict": "not scored"
+ },
+ {
+  "inscription": "Bhapel",
+  "signs": "7",
+  "confidence": "moderate",
+  "id": "P01",
+  "reader": "S.K. Pandey",
+  "reading": "Śrīmān Ravicandra",
+  "aksharas": 7,
+  "verdict": "pass"
  }
 ]

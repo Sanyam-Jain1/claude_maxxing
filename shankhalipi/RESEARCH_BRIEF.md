@@ -12,6 +12,10 @@ Status (2026-12-20):
   independent evidence; the Mukherjee method's rules let attested names fit most inscriptions
   by chance; two Mukherjee readings fail an independent sign count. The best bilingual lead is
   the Deogarh pillar (Vats 1952 pl. XIII c), which needs new photography.
+- **2022 BHU thesis processed** (STEP2 §9): 8 more readings; readers applying the method to
+  the same inscription agree only at chance level unless they share a source; about 20–25 new
+  usable shell photographs (mostly Muṇḍeśvarī), not the hundreds a decipherment needs. The
+  sign inventory (Salomon 1982a, 1986) is in UW Special Collections, Salomon papers, Box 4.
 
 (The plan below was written before Phase 0; it is kept as written.)
 

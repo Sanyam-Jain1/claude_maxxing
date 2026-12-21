@@ -35,10 +35,16 @@ stored in this repository: only readings, counts, citations and short quotations
    *Govindasyedaṃ nāma*, "this is the name of Govinda", and the epigraphist B.Ch. Chhabra
    took *idaṃ nāma*, "this name", to refer to the shell-script line itself. The only
    published photograph (Vats 1952, pl. XIII c) is too coarse to count the signs.
+7. **Readers who apply the method to the same inscription do not agree (section 9).** Where a
+   second reading was made without leaning on the first reading or on a readable text nearby,
+   the two readings share no more consonants than one of them shares with a random attested
+   name of the same length (Lala Bhagat: Mukherjee *Bālapyāditya* vs Kumar *vi bhu tā rya tā tā
+   dhya*, p = 0.58; Ci-Aruteun and Rajghat pairs, p = 0.61–0.76). High agreement occurs only where
+   the second reading depends on the first or on adjacent Brāhmī.
 
 ## 1. What was tested
 
-The readings database (`data/readings.tsv`, 89 rows) holds every published reading I found
+The readings database (`data/readings.tsv`, 97 rows: 89 from the archive.org sweep, 8 added from the 2022 BHU thesis in section 9) holds every published reading I found
 in the archive.org sweep (401 items checked; see SOURCES.md):
 
 | Reader | Readings | Source |
@@ -376,6 +382,132 @@ publish sign tables or rules precise enough to test.
 - **Two key Mukherjee sources were not found:** *Decipherment of the Shell Script* (1983)
   and Sharma (ed.) 1990. They may contain a sign table, which would enable condition 2 above.
 
+## 9. New material: the 2022 BHU thesis (added 2026-12-21)
+
+Source: Devendra Kumar, *Prācīn Bhārat meṁ Śaṅkha Lipi* (PhD thesis, Banaras Hindu University,
+2022; Shodhganga hdl 10603/457533), supplied as PDFs. The thesis text is in the legacy Kruti Dev
+font encoding; we converted it to Unicode with a mapping script (scratch tool, not stored) and
+read it in full. It contains a catalogue of 105 inscriptions (63 of them from Muṇḍeśvarī),
+109 plate images and a chapter on decipherment attempts. Nothing from the thesis is stored here
+except readings, counts, page references and our judgement of each plate.
+
+### 9.1 New readings
+
+| id | reader | inscription | reading | thesis page |
+|---|---|---|---|---|
+| K01 | D. Kumar | Tigwan 1 (Salomon: 7 signs) | *Ca vṛtte bhavanam* | 132–133 |
+| K02 | D. Kumar | Lala Bhagat pillar (= M04) | *vi bhu tā rya tā tā dhya* | 133–134 |
+| K03 | D. Kumar | Muṇḍeśvarī, pl. III.6 | *citaṇa bhiti* | 135 |
+| K04 | D. Kumar | Muṇḍeśvarī, pl. III.23 | *yaśoyaghatha* | 135 |
+| K05 | D. Kumar | Muṇḍeśvarī, pl. III.24 | *cetyantyo yant bhūta* (garbled in print) | 135 |
+| K06 | D. Kumar | Muṇḍeśvarī, pl. III.40 | *satyosatya* | 135 |
+| SG1 | A.K. Singh, quoted by Kumar | Muṇḍeśvarī, pl. III.23 (= K04) | *yiśaurtharyaighatha* | 135 |
+| P01 | S.K. Pandey, quoted by Kumar | Bhāpel (7 signs) | *Śrīmān Ravicandra* | 50 n. 109 |
+
+Kumar's method is the Mukherjee method: he compares the basic shapes with Gupta and Kuṭila
+Brāhmī and says the signs "derive from Brāhmī with Kuṣāṇa, Gupta and ornamental Kuṭila
+influence". He does not publish a sign table. His chapter 5 lists the consonants he has
+identified (ga, gha, ca, ṇa, ta, tha, dha, na, bha, ma, ya, ra, la, va, śa, sa) and says that no
+independent vowel could be read.
+
+**Length.** K01 (7 akṣaras, Tigwan 1 has 7 signs) and P01 (7 on a 7-sign eye-copy) pass the
+length test. Lala Bhagat is not scored: on the only image (an estampage, pl. I.14) I count 5
+clear units and one or two possible ones, so both Mukherjee's 5 and Kumar's 7 fit.
+
+**Name-likeness.** Kumar's eight reading words score like the other method readings: median
+3.90 bits/phoneme, 4 of 8 above the 95th percentile of length-matched names (binomial
+p = 0.0004). This is a weak test here, because K01 is a phrase rather than a name.
+
+### 9.2 Do two readers of one inscription agree? (`src/reader_agreement.py`)
+
+If the method recovers what is carved, two people applying it to the same signs should
+largely agree. We compare each pair of readings of one inscription by the longest common
+subsequence of their consonant classes: the first consonant of each akṣara, with aspirates
+merged and vowels ignored. This is a generous measure. Chance is estimated by replacing one
+reading with a random attested name of the same length.
+
+| inscription | readings | akṣaras | shared consonants | p (chance) | dependence |
+|---|---|---|---|---|---|
+| Lala Bhagat | Mukherjee *Bālapyāditya* / Kumar *vi bhu tā rya tā tā dhya* | 5 / 7 | 2 | 0.58 | none known |
+| Ci-Aruteun | Kern / Sarkar | 6 / 7 | 2 | 0.62 | Kern from the Brāhmī verse |
+| Ci-Aruteun | Jayaswal / Sarkar | 6 / 7 | 2 | 0.76 | Jayaswal from the Brāhmī verse |
+| Rajghat seal | Salomon / Padigar | 7 / 6 | 2 | 0.61 | Padigar from the Brāhmī reverse |
+| Ci-Aruteun | Kern / Jayaswal | 6 / 6 | 4 | 0.05 | both from the same Brāhmī verse |
+| Deogarh | Mukherjee / Vats | 5 / 4 | 4 | <0.001 | both from the adjacent Brāhmī |
+| Muṇḍeśvarī III.23 | Singh / Kumar | 6 / 5 | 4 | <0.001 | Kumar revises Singh |
+| Bharhut 3 | Mukherjee 1985 / 1990 | 10 / 10 | 9 | <0.001 | same reader |
+
+The pattern is clean, though the numbers are small:
+- Every pair with real agreement has an obvious shared source: the same Brāhmī text, an
+  earlier reading being corrected, or the same author.
+- Every pair without such a source agrees at chance level.
+
+This is condition 2 of section 7 failing between readers, not just within one reader's work.
+
+**Caveats.**
+- These are four independent comparisons, three of them at one site (Ci-Aruteun).
+- Kumar may have known Mukherjee's Lala Bhagat reading. Mukherjee's note on the pillar is in his
+  bibliography, though he never quotes the reading. If he knew it and still disagreed, that
+  makes the point more strongly.
+
+### 9.3 What the derivation drawing shows
+
+Plate I.5.2 reproduces a three-row derivation of the Khairigarh horse inscription in the form
+of Mukherjee's reading. Its rows are:
+1. the inscription;
+2. six extracted signs;
+3. six Brāhmī-like forms.
+
+Kumar does not name the source. In the drawing:
+- Signs 4, 5 and 6 are each shown re-oriented, marked with "=" and a dotted box, before they
+  match a Brāhmī form.
+- Sign 1 is given two alternative Brāhmī forms.
+- The large spirals and the long tails of the inscription are dropped.
+
+These are the degrees of freedom that our glyph test modelled (section 3): rotation, choice
+between letter variants, and discarding ornament. Here they are taken from a worked example
+of the method rather than from our reading of its description.
+
+### 9.4 The plates: how much new transcribable material?
+
+We graded all 109 plate images (`data/photo_catalogue.tsv`, rows "Kumar 2022 pl. …"):
+
+| | plates | grade A (signs separable) | grade B (partly) | grade C (not usable) |
+|---|---|---|---|---|
+| all | 109 | 17 | 55 | 37 |
+| Muṇḍeśvarī (III.4–66) | 63 | 5 | 35 | 23 |
+
+The images are about 700 px wide, printed halftone and then scanned. Most of the Muṇḍeśvarī
+plates are new field photographs of weathered blocks. The thesis treats all 63 as shell
+inscriptions, but by our judgement:
+- 20 are shell inscriptions of grade A or B;
+- 12 are ordinary box-headed script;
+- 7 are ornamented letters that are partly readable as ordinary script;
+- 6 are site views or mixed surfaces;
+- the rest are too faint to use.
+
+Kumar's three Muṇḍeśvarī readings that are illustrated (K04, K05, K06) are all of
+inscriptions in this "ornate" class. They are not typical shell inscriptions.
+
+So the thesis does **not** supply the corpus a decipherment needs: step 1 put that at several
+hundred transcribed inscriptions. It adds roughly 20 to 25 usable new photographs of shell
+inscriptions, most of them at Muṇḍeśvarī, and sharper copies of a few known ones.
+
+We made no blind sign counts on these plates. For most inscriptions with a published count, we
+had already read that count before seeing the plate.
+
+The material is useful in two ways:
+- **Muṇḍeśvarī.** It gives a single-site cluster for a future photographic campaign at
+  Muṇḍeśvarī, where repeated names between nearby pilgrims' records could be tested
+  (cf. Kheri 23 / Muṇḍeśvarī C, section 6).
+- **Tigwan 1.** It gives a clean, published 7-sign inscription with an explicit sign-by-sign
+  reading (K01). Salomon's sign classes check that reading:
+  - Salomon (JAIH 12: 56–58) assigns sign 5 to his "shell" class and sign 4 to his "double
+    curl" class.
+  - Kumar reads them *va* and *bha*.
+  - Any other occurrence of those classes that Kumar reads differently is a contradiction.
+  - He has published no other reading of those classes, so the test cannot yet be run.
+
 ## Reproduce
 
 ```
@@ -384,6 +516,7 @@ python3 audit_readings.py --data ../data --out ../results/audit_readings.json
 python3 glyph_freedom.py --font <NotoSansBrahmi-Regular.ttf> --out ../results/glyph_freedom.json --n-cal 10 --n-orn 6
 python3 chance_names.py --glyph ../results/glyph_freedom.json --data ../data --out ../results/chance_names.json --trials 3000
 python3 length_test.py --data ../data --out ../results/length_test.json
+python3 reader_agreement.py --data ../data --out ../results/reader_agreement.json
 python3 plot_audit.py --results ../results
 ```
 
